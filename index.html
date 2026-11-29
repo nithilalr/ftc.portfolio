@@ -16,7 +16,7 @@ body{margin:0;padding:24px 14px 60px;font-family:system-ui,-apple-system,sans-se
 .tab.act{background:var(--paper);border-top:3px solid var(--org)}
 .tgl{cursor:pointer;padding:7px 12px;margin-bottom:5px;border-radius:6px;border:1px solid rgba(255,255,255,.25);background:rgba(255,255,255,.1);color:#fff;font-family:monospace;font-size:.75rem;font-weight:700}
 .page{position:relative;background-color:var(--paper);background-image:linear-gradient(to right,var(--g2) 1px,transparent 1px),linear-gradient(to bottom,var(--g2) 1px,transparent 1px),linear-gradient(to right,var(--g1) 1px,transparent 1px),linear-gradient(to bottom,var(--g1) 1px,transparent 1px);background-size:100px 100px,100px 100px,20px 20px,20px 20px;border-radius:6px 16px 16px 6px;box-shadow:0 20px 50px rgba(0,0,0,.4);padding:40px 44px 52px 80px;border:1px solid var(--bdr);overflow:hidden}
-.page::before{content:"";position:absolute;top:0;bottom:0;left:54px;width:2px;backgroound:var(--red)}
+.page::before{content:"";position:absolute;top:0;bottom:0;left:54px;width:2px;background:var(--red)}
 .rings{position:absolute;top:20px;bottom:20px;left:10px;width:26px;background-image:radial-gradient(circle at 13px 18px,var(--bg) 6px,transparent 7px),linear-gradient(to right,#94a3b8,#cbd5e1,#64748b);background-size:26px 36px,13px 36px;background-repeat:repeat-y;pointer-events:none}
 .hdr{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;padding-bottom:12px;margin-bottom:32px;border-bottom:2px solid var(--ink);font-family:monospace;font-size:.8rem}
 .stamp{border:2px solid var(--org);color:var(--org);padding:3px 9px;font-weight:900;transform:rotate(-1.5deg)}
@@ -127,14 +127,14 @@ footer{margin-top:20px;padding-top:16px;border-top:2px solid var(--ink);display:
         <div class="card"><h3>🔌 Electronics</h3><p style="color:var(--mut);margin:0">Clean wiring and organized electronics help us troubleshoot quickly and keep the robot competition-ready.</p></div>
       </div>
     </section>
-       <section id="iterations">
-      <div class="srow"><div><div class="slbl">03 / ITERATION LOG</div><h2>Iteration Log</h2></div><div class="stag">IT-01 INTAKE &amp; IT-02 SHOOTER</div></div>
+    <section id="iterations">
+      <div class="srow"><div><div class="slbl">03 / ITERATION LOG</div><h2>Iteration Log</h2></div><div class="stag">IT-01 INTAKE // IT-02 &amp; IT-03 SHOOTER</div></div>
       <div class="it-lay" style="margin-bottom:44px;padding-bottom:44px;border-bottom:1.5px dashed var(--bdr)">
         <div class="grid2">
           <div class="taped"><img src="fig-a-wheels.jpg" onerror="this.src='https://placehold.co'"><div class="cap">FIG. A — VECTORED WHEEL PAIR</div></div>
           <div class="taped"><img src="fig-b-parts.jpg" onerror="this.src='https://placehold.co'"><div class="cap">FIG. B — WHEEL PARTS &amp; ROLLER SET</div></div>
-          <div class="taped"><img src="fig-c-floor1.jpg.png" onerror="this.src='https://placehold.co'"><div class="cap">FIG. C — BUILD FLOOR CAD CHECK</div></div>
-          <div class="taped"><img src="fig-f-turret.jpg" onerror="this.src='https://placehold.co'"><div class="cap">FIG. F — FITMENT &amp; FIELD TESTING</div></div>
+          <div class="taped"><img src="fig-c-floor1.jpg" onerror="this.src='https://placehold.co'"><div class="cap">FIG. C — BUILD FLOOR CAD CHECK</div></div>
+          <div class="taped"><img src="fig-d-floor2.jpg" onerror="this.src='https://placehold.co'"><div class="cap">FIG. D — FITMENT &amp; FIELD TESTING</div></div>
         </div>
         <aside class="notes">
           <div style="font-family:monospace;font-size:.74rem;font-weight:800;color:var(--org);margin-bottom:4px">ITERATION 01 // INTAKE</div>
@@ -152,11 +152,11 @@ footer{margin-top:20px;padding-top:16px;border-top:2px solid var(--ink);display:
           <div class="next"><strong style="color:var(--blu);font-family:monospace;font-size:.75rem">NEXT STEP</strong><br>Resize the wheel diameter against the intake envelope, reprint, and re-test the assembly on the robot.</div>
         </aside>
       </div>
-      <div class="it-lay">
+      <div class="it-lay" style="margin-bottom:44px;padding-bottom:44px;border-bottom:1.5px dashed var(--bdr)">
         <div class="grid2">
-          <div class="taped"><img src="shooter1.jpg" onerror="this.src='https://placehold.co'"><div class="cap">FIG. A — 3D-PRINTED SHOOTER PROTOTYPE</div></div>
-          <div class="taped"><img src="shooter2.jpg" onerror="this.src='https://placehold.co'"><div class="cap">FIG. B — SHOOTER CAD DESIGN V1</div></div>
-          <div class="taped"><img src="shooter3.jpg" onerror="this.src='https://placehold.co'"><div class="cap">FIG. C — RIGIDITY &amp; MOUNTING GEOMETRY</div></div>
+          <div class="taped"><img src="shooter-printed.jpg" onerror="this.src='https://placehold.co'"><div class="cap">FIG. A — 3D-PRINTED SHOOTER PROTOTYPE</div></div>
+          <div class="taped"><img src="shooter-cad1.jpg" onerror="this.src='https://placehold.co'"><div class="cap">FIG. B — SHOOTER CAD DESIGN V1</div></div>
+          <div class="taped"><img src="shooter-cad2.jpg" onerror="this.src='https://placehold.co'"><div class="cap">FIG. C — RIGIDITY &amp; MOUNTING GEOMETRY</div></div>
           <div class="taped"><img src="shooter-cad3.jpg" onerror="this.src='https://placehold.co'"><div class="cap">FIG. D — ENVELOPE &amp; CLEARANCE REVIEW</div></div>
         </div>
         <aside class="notes">
@@ -175,8 +175,30 @@ footer{margin-top:20px;padding-top:16px;border-top:2px solid var(--ink);display:
           <div class="next"><strong style="color:var(--blu);font-family:monospace;font-size:.75rem">NEXT STEPS</strong><br>Resize the shooter to make it smaller while keeping the improved stability and accuracy of the new design.</div>
         </aside>
       </div>
+      <div class="it-lay">
+        <div class="grid2">
+          <div class="taped"><img src="shooter-v3-printed.jpg" onerror="this.src='https://placehold.co'"><div class="cap">FIG. A — COMPACT SHOOTER REDESIGN</div></div>
+          <div class="taped"><img src="shooter-v3-cad1.jpg" onerror="this.src='https://placehold.co'"><div class="cap">FIG. B — DOWNSIZED GEOMETRY CAD</div></div>
+          <div class="taped"><img src="shooter-v3-cad2.jpg" onerror="this.src='https://placehold.co'"><div class="cap">FIG. C — CHASSIS FITMENT &amp; MOUNTING</div></div>
+          <div class="taped"><img src="shooter-v3-test.jpg" onerror="this.src='https://placehold.co'"><div class="cap">FIG. D — ROBOT INTEGRATION &amp; TEST</div></div>
+        </div>
+        <aside class="notes">
+          <div style="font-family:monospace;font-size:.74rem;font-weight:800;color:var(--org);margin-bottom:4px">ITERATION 03 // SHOOTER</div>
+          <h3>Compact Shooter Redesign</h3>
+          <p><strong>What We Had:</strong> Our IT-02 rigid shooter improved launch stability and accuracy, but its oversized footprint prevented it from mounting cleanly inside the robot's frame.</p>
+          <p><strong>What We Changed:</strong> We overhauled the shooter geometry in CAD (Figs. B–C) and printed a compact revision (Fig. A), trimming excess bulk and reshaping the housing while keeping the reinforced structure that eliminated flex.</p>
+          <p><strong>Result:</strong> The redesigned shooter now clears surrounding subsystems and seats properly on the chassis without sacrificing shot consistency (Fig. D).</p>
+          <table>
+            <tr><td>Iteration</td><td>IT-03</td></tr>
+            <tr><td>Subsystem</td><td>Shooter</td></tr>
+            <tr><td>Part</td><td>Compact rigid shooter</td></tr>
+            <tr><td>Process</td><td>FDM / PLA</td></tr>
+            <tr><td>Status</td><td>Mounted &amp; testing</td></tr>
+          </table>
+          <div class="next"><strong style="color:var(--blu);font-family:monospace;font-size:.75rem">NEXT STEPS</strong><br>Run full-field shooting consistency trials and fine-tune flywheel/launch angles for match play.</div>
+        </aside>
+      </div>
     </section>
-
     <section id="code">
       <div class="srow"><div><div class="slbl">04 / SOFTWARE LAYER</div><h2>The Code</h2></div><div class="stag">JAVA // OPENCV // FTC SDK</div></div>
       <div class="cgrid">
@@ -255,34 +277,9 @@ function tab(n,b){
   b.classList.add('act');
   document.getElementById('p-'+n).classList.add('act');
   const m={auto:['SUPERNOVA.ROBOT / AUTO.JAVA','LN 12'],teleop:['SUPERNOVA.ROBOT / TELEOP.JAVA','LN 7'],vision:['SUPERNOVA.ROBOT / VISION.JAVA','LN 7']};
-  document.getElementById('fname').textContent=m[n][0];
-  document.getElementById('fln').textContent=m[n][1];
+  document.getElementById('fname').textContent=m[n];
+  document.getElementById('fln').textContent=m[n];
 }
 </script>
 </body>
-</html> 
-
-      <div class="it-lay" style="margin-top:44px;padding-top:44px;border-top:1.5px dashed var(--bdr)">
-        <div class="grid2">
-          <div class="taped"><img src="shooter-v3-printed.jpg" onerror="this.src='https://placehold.co'"><div class="cap">FIG. A — COMPACT SHOOTER REDESIGN</div></div>
-          <div class="taped"><img src="shooter-v3-cad1.jpg" onerror="this.src='https://placehold.co'"><div class="cap">FIG. B — DOWNSIZED GEOMETRY CAD</div></div>
-          <div class="taped"><img src="shooter-v3-cad2.jpg" onerror="this.src='https://placehold.co'"><div class="cap">FIG. C — CHASSIS FITMENT &amp; MOUNTING</div></div>
-          <div class="taped"><img src="shooter-v3-test.jpg" onerror="this.src='https://placehold.co'"><div class="cap">FIG. D — ROBOT INTEGRATION &amp; TEST</div></div>
-        </div>
-        <aside class="notes">
-          <div style="font-family:monospace;font-size:.74rem;font-weight:800;color:var(--org);margin-bottom:4px">ITERATION 03 // SHOOTER</div>
-          <h3>Compact Shooter Redesign</h3>
-          <p><strong>What We Had:</strong> Our IT-02 rigid shooter improved launch stability and accuracy, but its oversized footprint prevented it from mounting cleanly inside the robot's frame.</p>
-          <p><strong>What We Changed:</strong> We overhauled the shooter geometry in CAD (Figs. B–C) and printed a compact revision (Fig. A), trimming excess bulk and reshaping the housing while keeping the reinforced structure that eliminated flex.</p>
-          <p><strong>Result:</strong> The redesigned shooter now clears surrounding subsystems and seats properly on the chassis without sacrificing shot consistency (Fig. D).</p>
-          <table>
-            <tr><td>Iteration</td><td>IT-03</td></tr>
-            <tr><td>Subsystem</td><td>Shooter</td></tr>
-            <tr><td>Part</td><td>Compact rigid shooter</td></tr>
-            <tr><td>Process</td><td>FDM / PLA</td></tr>
-            <tr><td>Status</td><td>Mounted &amp; testing</td></tr>
-          </table>
-          <div class="next"><strong style="color:var(--blu);font-family:monospace;font-size:.75rem">NEXT STEPS</strong><br>Run full-field shooting consistency trials and fine-tune flywheel/launch angles for match play.</div>
-        </aside>
-      </div>
-
+</html>
