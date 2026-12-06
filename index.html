@@ -63,9 +63,6 @@ td{padding:8px 4px;border-bottom:1px solid var(--bdr)}td:first-child{color:var(-
 .ibody{padding:18px;font-family:monospace;font-size:.8rem;line-height:1.6;overflow-x:auto;min-height:210px}
 .cpanel{display:none;margin:0;white-space:pre}.cpanel.act{display:block}
 .ifoot{display:flex;justify-content:space-between;padding:8px 14px;background:rgba(255,255,255,.03);border-top:1px solid rgba(255,255,255,.1);font-family:monospace;font-size:.68rem;color:#64748b}
-.tl{margin-top:22px;padding-left:22px;border-left:2px solid var(--org)}
-.tli{position:relative;padding:0 0 22px 16px}
-.tli::before{content:"✓";position:absolute;left:-32px;top:0;width:18px;height:18px;border-radius:50%;background:var(--org);color:#fff;font-size:.7rem;font-weight:900;display:flex;align-items:center;justify-content:center}
 footer{margin-top:20px;padding-top:16px;border-top:2px solid var(--ink);display:flex;justify-content:space-between;font-family:monospace;font-size:.78rem;color:var(--mut)}
 @media(max-width:880px){.hero,.it-lay,.cgrid,.grid2,.grid3{grid-template-columns:1fr}.page{padding:24px 18px 32px 36px}.page::before{left:22px}.rings{display:none}.tabs{padding-left:6px}}
 </style>
@@ -79,7 +76,6 @@ footer{margin-top:20px;padding-top:16px;border-top:2px solid var(--ink);display:
       <a href="#robot" class="tab">02_ROBOT</a>
       <a href="#iterations" class="tab">03_ITERATIONS</a>
       <a href="#code" class="tab">04_CODE</a>
-      <a href="#progress" class="tab">05_LOGBOOK</a>
     </div>
     <button class="tgl" onclick="document.body.classList.toggle('bp')">📐 Toggle Blueprint / Lab Paper</button>
   </nav>
@@ -134,7 +130,7 @@ footer{margin-top:20px;padding-top:16px;border-top:2px solid var(--ink);display:
           <div class="taped"><img src="fig-a-wheels.jpg" onerror="this.src='https://placehold.co'"><div class="cap">FIG. A — VECTORED WHEEL PAIR</div></div>
           <div class="taped"><img src="fig-b-parts.jpg" onerror="this.src='https://placehold.co'"><div class="cap">FIG. B — WHEEL PARTS &amp; ROLLER SET</div></div>
           <div class="taped"><img src="fig-c-floor1.jpg" onerror="this.src='https://placehold.co'"><div class="cap">FIG. C — BUILD FLOOR CAD CHECK</div></div>
-          <div class="taped"><img src="fig-f-turret.jpg" onerror="this.src='https://placehold.co'"><div class="cap">FIG. D — FITMENT &amp; FIELD TESTING</div></div>
+          <div class="taped"><img src="fig-d-floor2.jpg" onerror="this.src='https://placehold.co'"><div class="cap">FIG. D — FITMENT &amp; FIELD TESTING</div></div>
         </div>
         <aside class="notes">
           <div style="font-family:monospace;font-size:.74rem;font-weight:800;color:var(--org);margin-bottom:4px">ITERATION 01 // INTAKE</div>
@@ -250,8 +246,6 @@ if (aprilTag.id == TARGET_ID) {
         </div>
       </div>
     </section>
-    <section id="progress">
-    </section>
     <footer><div><strong>FTC TEAM 37186 — SUPERNOVA</strong> // ENGINEERING NOTEBOOK</div><div><a href="#top" style="color:var(--org);text-decoration:none;font-weight:700">↑ BACK TO TOP</a></div></footer>
   </main>
 </div>
@@ -262,8 +256,8 @@ function tab(n,b){
   b.classList.add('act');
   document.getElementById('p-'+n).classList.add('act');
   const m={auto:['SUPERNOVA.ROBOT / AUTO.JAVA','LN 12'],teleop:['SUPERNOVA.ROBOT / TELEOP.JAVA','LN 7'],vision:['SUPERNOVA.ROBOT / VISION.JAVA','LN 7']};
-  document.getElementById('fname').textContent=m[n];
-  document.getElementById('fln').textContent=m[n];
+  document.getElementById('fname').textContent=m[n][0];
+  document.getElementById('fln').textContent=m[n][1];
 }
 </script>
 </body>
