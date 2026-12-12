@@ -46,13 +46,14 @@ body.bp .taped{background:#132038;border-color:var(--bdr)}
 .stream video{display:block;width:100%;aspect-ratio:4/3;object-fit:cover}
 .sbadge{position:absolute;top:10px;left:10px;background:rgba(15,23,42,.85);color:#fff;border:1px solid rgba(255,255,255,.25);padding:3px 8px;font-family:monospace;font-size:.66rem;font-weight:800}
 .sover{position:absolute;left:0;right:0;bottom:0;padding:18px 12px 10px;background:linear-gradient(to top,rgba(8,12,20,.92),transparent);display:flex;justify-content:space-between;align-items:flex-end;color:#fff}
-.it-lay{display:flex;flex-direction:column;gap:16px}
-.it-lay .grid2{grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:14px}
-.notes{background:var(--alt);border:1.5px solid var(--ink);border-radius:6px;padding:18px 22px;box-shadow:5px 5px 0 var(--ink);display:grid;grid-template-columns:1.45fr 0.85fr;gap:24px;align-items:start}
-.notes h3{margin:0 0 8px;text-transform:uppercase}.notes p{font-size:.88rem;color:var(--mut);margin:0 0 10px}
-table{width:100%;border-collapse:collapse;margin:0 0 12px;font-family:monospace;font-size:.76rem}
-td{padding:6px 4px;border-bottom:1px solid var(--bdr)}td:first-child{color:var(--mut);font-weight:700;text-transform:uppercase}td:last-child{text-align:right;font-weight:800}
-.next{margin-top:8px;padding-left:12px;border-left:3px solid var(--blu);font-size:.86rem}
+.it-lay{display:flex;flex-direction:column;gap:24px;margin-bottom:56px!important;padding-bottom:56px!important}
+.it-lay:last-of-type{margin-bottom:0!important;padding-bottom:0!important}
+.it-lay .grid2{grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:20px}
+.notes{background:var(--alt);border:1.5px solid var(--ink);border-radius:6px;padding:26px 28px;box-shadow:5px 5px 0 var(--ink);display:grid;grid-template-columns:1.45fr 0.85fr;gap:32px;align-items:start}
+.notes h3{margin:0 0 12px;text-transform:uppercase}.notes p{font-size:.92rem;color:var(--mut);margin:0 0 14px;line-height:1.7}
+table{width:100%;border-collapse:collapse;margin:0 0 16px;font-family:monospace;font-size:.78rem}
+td{padding:8px 4px;border-bottom:1px solid var(--bdr)}td:first-child{color:var(--mut);font-weight:700;text-transform:uppercase}td:last-child{text-align:right;font-weight:800}
+.next{margin-top:12px;padding-left:14px;border-left:3px solid var(--blu);font-size:.9rem;line-height:1.6}
 .cgrid{display:grid;grid-template-columns:.9fr 1.1fr;gap:24px;align-items:start}
 .sitem{display:grid;grid-template-columns:28px 1fr;gap:10px;padding:12px 0;border-bottom:1px solid var(--bdr)}
 .ide{background:var(--code);color:#e2e8f0;border-radius:8px;border:2px solid var(--ink);box-shadow:5px 5px 0 var(--ink);overflow:hidden}
@@ -65,20 +66,7 @@ td{padding:6px 4px;border-bottom:1px solid var(--bdr)}td:first-child{color:var(-
 .ifoot{display:flex;justify-content:space-between;padding:8px 14px;background:rgba(255,255,255,.03);border-top:1px solid rgba(255,255,255,.1);font-family:monospace;font-size:.68rem;color:#64748b}
 footer{margin-top:20px;padding-top:16px;border-top:2px solid var(--ink);display:flex;justify-content:space-between;font-family:monospace;font-size:.78rem;color:var(--mut)}
 @media(max-width:880px){.hero,.notes,.cgrid,.grid2,.grid3{grid-template-columns:1fr}.page{padding:24px 18px 32px 36px}.page::before{left:22px}.rings{display:none}.tabs{padding-left:6px}}
-@media print {
-  @page { size: letter; margin: 0.35in; }
-  body { background: #fff !important; padding: 0 !important; font-size: 10.5px; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
-  .tabs, .rings, .btns { display: none !important; }
-  .page { box-shadow: none !important; border: 1.5px solid #181c26 !important; border-radius: 0 !important; padding: 14px 18px 14px 32px !important; }
-  .page::before { left: 16px !important; }
-  section { padding: 14px 0 !important; }
-  #iterations, #code { break-before: page; page-break-before: always; }
-  .it-lay, .hero, .cgrid, .taped, .card, .notes, .ide, .stream { break-inside: avoid; page-break-inside: avoid; }
-  .it-lay { margin-bottom: 14px !important; padding-bottom: 14px !important; gap: 10px !important; }
-  .taped { padding: 5px !important; box-shadow: none !important; }
-  .taped::before { display: none !important; }
-  .notes { padding: 10px 14px !important; box-shadow: none !important; gap: 14px !important; }
-}{@page{size:letter;margin:.35in}body{background:#fff!important;padding:0!important;font-size:10.5px}.tabs,.rings,.btns{display:none!important}.page{box-shadow:none!important;border:none!important;padding:10px 14px 10px 30px!important}.page::before{left:16px!important}section{padding:14px 0!important}.it-lay,.hero,.cgrid,.taped,.card,.notes,.ide,.stream{break-inside:avoid;page-break-inside:avoid}.it-lay{margin-bottom:14px!important;padding-bottom:14px!important;gap:10px!important}.taped{padding:5px!important;box-shadow:none!important}.taped::before{display:none!important}.notes{padding:10px 14px!important;box-shadow:none!important;gap:14px!important}}
+@media print{@page{size:letter;margin:.35in}body{background:#fff!important;padding:0!important;font-size:10.5px;-webkit-print-color-adjust:exact;print-color-adjust:exact}.tabs,.rings,.btns{display:none!important}.page{box-shadow:none!important;border:1.5px solid #181c26!important;border-radius:0!important;padding:14px 18px 14px 32px!important}.page::before{left:16px!important}section{padding:16px 0!important}.hero,.cgrid,.taped,.card,.notes,.ide,.stream{break-inside:avoid;page-break-inside:avoid}.it-lay{margin-bottom:22px!important;padding-bottom:22px!important;gap:12px!important}.it-lay .grid2{gap:12px!important}.taped{padding:6px!important;box-shadow:none!important}.taped::before{display:none!important}.notes{padding:12px 16px!important;box-shadow:none!important;gap:16px!important}}
 </style>
 </head>
 <body>
@@ -141,7 +129,7 @@ footer{margin-top:20px;padding-top:16px;border-top:2px solid var(--ink);display:
     </section>
     <section id="iterations">
       <div class="srow"><div><div class="slbl">03 / ITERATION LOG</div><h2>Iteration Log</h2></div><div class="stag">IT-01 TO IT-07 // FULL ENGINEERING PROGRESSION</div></div>
-      <div class="it-lay" style="margin-bottom:36px;padding-bottom:36px;border-bottom:1.5px dashed var(--bdr)">
+      <div class="it-lay" style="border-bottom:1.5px dashed var(--bdr)">
         <div class="grid2">
           <div class="taped"><img src="compliant-intake1.jpg" onerror="this.src='https://placehold.co'"><div class="cap">FIG. A — COMPLIANT WHEEL INTAKE ASSEMBLY</div></div>
           <div class="taped"><img src="compliant-intake2.jpg" onerror="this.src='https://placehold.co'"><div class="cap">FIG. B — COMPLIANT WHEELS CLOSE-UP</div></div>
@@ -166,7 +154,7 @@ footer{margin-top:20px;padding-top:16px;border-top:2px solid var(--ink);display:
           </div>
         </aside>
       </div>
-      <div class="it-lay" style="margin-bottom:36px;padding-bottom:36px;border-bottom:1.5px dashed var(--bdr)">
+      <div class="it-lay" style="border-bottom:1.5px dashed var(--bdr)">
         <div class="grid2">
           <div class="taped"><img src="fig-a-wheels.jpg" onerror="this.src='https://placehold.co'"><div class="cap">FIG. A — VECTORED WHEEL PAIR</div></div>
           <div class="taped"><img src="fig-b-parts.jpg" onerror="this.src='https://placehold.co'"><div class="cap">FIG. B — WHEEL PARTS &amp; ROLLER SET</div></div>
@@ -193,7 +181,7 @@ footer{margin-top:20px;padding-top:16px;border-top:2px solid var(--ink);display:
           </div>
         </aside>
       </div>
-      <div class="it-lay" style="margin-bottom:36px;padding-bottom:36px;border-bottom:1.5px dashed var(--bdr)">
+      <div class="it-lay" style="border-bottom:1.5px dashed var(--bdr)">
         <div class="grid2">
           <div class="taped"><img src="shooter-printed.jpg" onerror="this.src='https://placehold.co'"><div class="cap">FIG. A — 3D-PRINTED SHOOTER PROTOTYPE</div></div>
           <div class="taped"><img src="shooter-cad1.jpg" onerror="this.src='https://placehold.co'"><div class="cap">FIG. B — SHOOTER CAD DESIGN V1</div></div>
@@ -220,7 +208,7 @@ footer{margin-top:20px;padding-top:16px;border-top:2px solid var(--ink);display:
           </div>
         </aside>
       </div>
-      <div class="it-lay" style="margin-bottom:36px;padding-bottom:36px;border-bottom:1.5px dashed var(--bdr)">
+      <div class="it-lay" style="border-bottom:1.5px dashed var(--bdr)">
         <div class="grid2">
           <div class="taped"><img src="shooter-v3-printed.jpg" onerror="this.src='https://placehold.co'"><div class="cap">FIG. A — COMPACT SHOOTER REDESIGN</div></div>
           <div class="taped"><img src="shooter-v3-cad1.jpg" onerror="this.src='https://placehold.co'"><div class="cap">FIG. B — DOWNSIZED GEOMETRY CAD</div></div>
@@ -247,7 +235,7 @@ footer{margin-top:20px;padding-top:16px;border-top:2px solid var(--ink);display:
           </div>
         </aside>
       </div>
-      <div class="it-lay" style="margin-bottom:36px;padding-bottom:36px;border-bottom:1.5px dashed var(--bdr)">
+      <div class="it-lay" style="border-bottom:1.5px dashed var(--bdr)">
         <div class="grid2">
           <div class="taped"><img src="mecanum-chassis1.jpg" onerror="this.src='https://placehold.co'"><div class="cap">FIG. A — MECANUM DRIVETRAIN ASSEMBLY</div></div>
           <div class="taped"><img src="mecanum-chassis2.jpg" onerror="this.src='https://placehold.co'"><div class="cap">FIG. B — CHASSIS LAYOUT &amp; WHEEL GEOMETRY</div></div>
@@ -272,7 +260,7 @@ footer{margin-top:20px;padding-top:16px;border-top:2px solid var(--ink);display:
           </div>
         </aside>
       </div>
-      <div class="it-lay" style="margin-bottom:36px;padding-bottom:36px;border-bottom:1.5px dashed var(--bdr)">
+      <div class="it-lay" style="border-bottom:1.5px dashed var(--bdr)">
         <div class="grid2">
           <div class="taped"><img src="rubber-intake1.jpg" onerror="this.src='https://placehold.co'"><div class="cap">FIG. A — RUBBER BAND INTAKE ASSEMBLY</div></div>
           <div class="taped"><img src="rubber-intake2.jpg" onerror="this.src='https://placehold.co'"><div class="cap">FIG. B — TRANSFER PATH TOWARD SHOOTER</div></div>
