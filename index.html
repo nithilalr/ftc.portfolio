@@ -28,7 +28,7 @@ section:first-of-type{padding-top:6px}section:last-of-type{border-bottom:none}
 h1{font-size:clamp(2.6rem,6vw,4.5rem);line-height:.95;letter-spacing:-2px;margin:10px 0 16px}
 h1 span{display:block;color:var(--org);text-decoration:underline wavy 3px;text-underline-offset:7px}
 h2{margin:0;font-size:clamp(1.7rem,4vw,2.5rem);letter-spacing:-1px;text-transform:uppercase}
-.hero{display:grid;grid-template-columns:1.1fr .9fr;align-items:center;gap:36px}
+.hero{display:grid;grid-template-columns:0.85fr 1.15fr;align-items:center;gap:36px}
 .eye{display:inline-block;font-family:monospace;font-size:.76rem;font-weight:800;color:var(--blu);background:rgba(29,111,165,.1);padding:4px 9px;border-radius:4px}
 .btns{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}
 .btn{padding:10px 16px;border-radius:6px;text-decoration:none;font-family:monospace;font-weight:800;font-size:.82rem}
@@ -42,10 +42,10 @@ body.bp .taped{background:#132038;border-color:var(--bdr)}
 .grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
 .grid2{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}
 .card{padding:18px;background:var(--alt);border:1.5px solid var(--bdr);border-radius:6px}
-.stream{position:relative;border:2px solid var(--ink);border-radius:8px;overflow:hidden;background:#0c111d;box-shadow:5px 5px 0 var(--ink)}
-.stream video{display:block;width:100%;max-height:440px;object-fit:cover}
-.sbadge{position:absolute;top:14px;left:14px;background:rgba(15,23,42,.85);color:#fff;border:1px solid rgba(255,255,255,.25);padding:4px 9px;font-family:monospace;font-size:.72rem;font-weight:800}
-.sover{position:absolute;left:0;right:0;bottom:0;padding:24px 18px 14px;background:linear-gradient(to top,rgba(8,12,20,.92),transparent);display:flex;justify-content:space-between;align-items:flex-end;color:#fff}
+.stream{position:relative;max-width:520px;border:2px solid var(--ink);border-radius:8px;overflow:hidden;background:#0c111d;box-shadow:5px 5px 0 var(--ink)}
+.stream video{display:block;width:100%;aspect-ratio:4/3;object-fit:cover}
+.sbadge{position:absolute;top:12px;left:12px;background:rgba(15,23,42,.85);color:#fff;border:1px solid rgba(255,255,255,.25);padding:3px 8px;font-family:monospace;font-size:.68rem;font-weight:800}
+.sover{position:absolute;left:0;right:0;bottom:0;padding:20px 14px 12px;background:linear-gradient(to top,rgba(8,12,20,.92),transparent);display:flex;justify-content:space-between;align-items:flex-end;color:#fff}
 .it-lay{display:grid;grid-template-columns:1.3fr .9fr;gap:24px;align-items:start}
 .notes{background:var(--alt);border:1.5px solid var(--ink);border-radius:6px;padding:22px;box-shadow:5px 5px 0 var(--ink)}
 .notes h3{margin:0 0 10px;text-transform:uppercase}.notes p{font-size:.9rem;color:var(--mut);margin:0 0 12px}
@@ -64,6 +64,7 @@ td{padding:8px 4px;border-bottom:1px solid var(--bdr)}td:first-child{color:var(-
 .ifoot{display:flex;justify-content:space-between;padding:8px 14px;background:rgba(255,255,255,.03);border-top:1px solid rgba(255,255,255,.1);font-family:monospace;font-size:.68rem;color:#64748b}
 footer{margin-top:20px;padding-top:16px;border-top:2px solid var(--ink);display:flex;justify-content:space-between;font-family:monospace;font-size:.78rem;color:var(--mut)}
 @media(max-width:880px){.hero,.it-lay,.cgrid,.grid2,.grid3{grid-template-columns:1fr}.page{padding:24px 18px 32px 36px}.page::before{left:22px}.rings{display:none}.tabs{padding-left:6px}}
+@media print{@page{size:letter;margin:.35in}body{background:#fff!important;padding:0!important;font-size:11px}.tabs,.rings,.btns{display:none!important}.page{box-shadow:none!important;border:none!important;padding:12px 16px 12px 34px!important}.page::before{left:18px!important}section{padding:18px 0!important}.it-lay,.hero,.cgrid,.taped,.card,.notes,.ide,.stream{break-inside:avoid;page-break-inside:avoid}.it-lay{margin-bottom:18px!important;padding-bottom:18px!important;gap:14px!important}.taped{padding:6px!important;box-shadow:none!important}.taped::before{display:none!important}.notes{padding:12px!important;box-shadow:none!important}}
 </style>
 </head>
 <body>
@@ -94,8 +95,8 @@ footer{margin-top:20px;padding-top:16px;border-top:2px solid var(--ink);display:
           </div>
         </div>
         <div class="taped">
-          <video autoplay loop muted playsinline poster="https://unsplash.com"><source src="robot-video.mov" type="video/quicktime"><source src="robot-video.mov" type="video/mp4"></video>
-          <div class="cap">FIG 0.1 — SUPERNOVA PROTOTYPE FIELD TEST</div>
+          <img src="robot-main.jpg" alt="FTC Team 37186 Supernova Robot" onerror="this.src='https://placehold.co'">
+          <div class="cap">FIG 0.1 — FTC TEAM 37186 SUPERNOVA ROBOT</div>
         </div>
       </div>
     </section>
@@ -121,7 +122,7 @@ footer{margin-top:20px;padding-top:16px;border-top:2px solid var(--ink);display:
       <div class="stream">
         <div class="sbadge">ITERATION 01</div>
         <video autoplay loop muted playsinline poster="https://unsplash.com"><source src="robot-video.mov" type="video/quicktime"><source src="robot-video.mov" type="video/mp4"></video>
-        <div class="sover"><div><div style="font-family:monospace;font-size:.72rem;color:#38bdf8;font-weight:800">FIRST FUNCTIONAL BUILD</div><div style="font-size:1.15rem;font-weight:900">FIELD TEST // CHASSIS &amp; DRIVETRAIN</div></div><div style="font-family:monospace;font-size:.74rem">SYS-01 / LOOP</div></div>
+        <div class="sover"><div><div style="font-family:monospace;font-size:.68rem;color:#38bdf8;font-weight:800">FIRST FUNCTIONAL BUILD</div><div style="font-size:1.05rem;font-weight:900">FIELD TEST // CHASSIS &amp; DRIVETRAIN</div></div><div style="font-family:monospace;font-size:.7rem">SYS-01 / LOOP</div></div>
       </div>
     </section>
     <section id="iterations">
