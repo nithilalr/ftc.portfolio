@@ -42,8 +42,7 @@ body.bp .taped{background:#132038;border-color:var(--bdr)}
 .grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
 .grid2{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}
 .card{padding:18px;background:var(--alt);border:1.5px solid var(--bdr);border-radius:6px}
-.snum{font-family:monospace;font-size:1.9rem;font-weight:900;color:var(--org)}
-.stream{position:relative;border:2px solid var(--ink);border-radius:8px;overflow:hidden;background:#0c111d;box-shadow:5px 5px 0 var(--ink);margin-bottom:24px}
+.stream{position:relative;border:2px solid var(--ink);border-radius:8px;overflow:hidden;background:#0c111d;box-shadow:5px 5px 0 var(--ink)}
 .stream video{display:block;width:100%;max-height:440px;object-fit:cover}
 .sbadge{position:absolute;top:14px;left:14px;background:rgba(15,23,42,.85);color:#fff;border:1px solid rgba(255,255,255,.25);padding:4px 9px;font-family:monospace;font-size:.72rem;font-weight:800}
 .sover{position:absolute;left:0;right:0;bottom:0;padding:24px 18px 14px;background:linear-gradient(to top,rgba(8,12,20,.92),transparent);display:flex;justify-content:space-between;align-items:flex-end;color:#fff}
@@ -118,7 +117,7 @@ footer{margin-top:20px;padding-top:16px;border-top:2px solid var(--ink);display:
       </div>
     </section>
     <section id="robot">
-      <div class="srow"><div><div class="slbl">02 / MACHINE SCHEMATICS</div><h2>The Robot</h2></div><div class="stag">TIME-STREAM // SCROLL HORIZONTALLY →</div></div>
+      <div class="srow"><div><div class="slbl">02 / MACHINE SCHEMATICS</div><h2>The Robot</h2></div><div class="stag">TIME-STREAM // FIELD TEST</div></div>
       <div class="stream">
         <div class="sbadge">ITERATION 01</div>
         <video autoplay loop muted playsinline poster="https://unsplash.com"><source src="robot-video.mov" type="video/quicktime"><source src="robot-video.mov" type="video/mp4"></video>
@@ -126,7 +125,28 @@ footer{margin-top:20px;padding-top:16px;border-top:2px solid var(--ink);display:
       </div>
     </section>
     <section id="iterations">
-      <div class="srow"><div><div class="slbl">03 / ITERATION LOG</div><h2>Iteration Log</h2></div><div class="stag">IT-01 INTAKE // IT-02–03 SHOOTER // IT-04 CHASSIS</div></div>
+      <div class="srow"><div><div class="slbl">03 / ITERATION LOG</div><h2>Iteration Log</h2></div><div class="stag">IT-01 TO IT-07 // FULL ENGINEERING PROGRESSION</div></div>
+      <div class="it-lay" style="margin-bottom:44px;padding-bottom:44px;border-bottom:1.5px dashed var(--bdr)">
+        <div class="grid2">
+          <div class="taped"><img src="compliant-intake1.jpg" onerror="this.src='https://placehold.co'"><div class="cap">FIG. A — COMPLIANT WHEEL INTAKE ASSEMBLY</div></div>
+          <div class="taped"><img src="compliant-intake2.jpg" onerror="this.src='https://placehold.co'"><div class="cap">FIG. B — COMPLIANT WHEELS CLOSE-UP</div></div>
+        </div>
+        <aside class="notes">
+          <div style="font-family:monospace;font-size:.74rem;font-weight:800;color:var(--org);margin-bottom:4px">ITERATION 01 // INTAKE</div>
+          <h3>Compliant Wheel Intake</h3>
+          <p><strong>What We Had:</strong> Our initial baseline intake assembly (Fig. A) built to collect game pieces from the field floor.</p>
+          <p><strong>Design &amp; Components:</strong> This first version used soft, flexible compliant wheels (Fig. B) mounted along the intake shaft to grip and pull balls inward on contact.</p>
+          <p><strong>Observation:</strong> While the compliant wheels gripped well straight-on, pieces entering at an angle sometimes bounced or jammed before feeding cleanly into the robot.</p>
+          <table>
+            <tr><td>Iteration</td><td>IT-01</td></tr>
+            <tr><td>Subsystem</td><td>Intake</td></tr>
+            <tr><td>Part</td><td>Compliant wheel intake</td></tr>
+            <tr><td>Wheel Type</td><td>Flexible compliant wheels</td></tr>
+            <tr><td>Status</td><td>Baseline tested</td></tr>
+          </table>
+          <div class="next"><strong style="color:var(--blu);font-family:monospace;font-size:.75rem">NEXT STEP</strong><br>Transition to angled vectored wheels to center game pieces automatically at the intake mouth.</div>
+        </aside>
+      </div>
       <div class="it-lay" style="margin-bottom:44px;padding-bottom:44px;border-bottom:1.5px dashed var(--bdr)">
         <div class="grid2">
           <div class="taped"><img src="fig-a-wheels.jpg" onerror="this.src='https://placehold.co'"><div class="cap">FIG. A — VECTORED WHEEL PAIR</div></div>
@@ -135,13 +155,13 @@ footer{margin-top:20px;padding-top:16px;border-top:2px solid var(--ink);display:
           <div class="taped"><img src="fig-d-floor2.jpg" onerror="this.src='https://placehold.co'"><div class="cap">FIG. D — FITMENT &amp; FIELD TESTING</div></div>
         </div>
         <aside class="notes">
-          <div style="font-family:monospace;font-size:.74rem;font-weight:800;color:var(--org);margin-bottom:4px">ITERATION 01 // INTAKE</div>
+          <div style="font-family:monospace;font-size:.74rem;font-weight:800;color:var(--org);margin-bottom:4px">ITERATION 02 // INTAKE</div>
           <h3>Vectored Wheel Intake</h3>
           <p>In this iteration we moved the intake rollers over to vectored wheels, so the angled rollers pull game pieces in more smoothly and keep them from getting stuck or misaligned at the mouth of the intake. Fig. A shows the printed pair; Fig. B shows the parts that make up each wheel — the hub and the individual rollers that press into its circumference.</p>
           <p>The wheels came out slightly too large to seat cleanly inside the intake design, so the fitment is being adjusted before the assembly goes back onto the robot.</p>
           <p>Figs. C and D are the CAD and build-floor verification side of the same iteration — reviewing the assembly in Onshape and checking the printed parts against the model on the build floor.</p>
           <table>
-            <tr><td>Iteration</td><td>IT-01</td></tr>
+            <tr><td>Iteration</td><td>IT-02</td></tr>
             <tr><td>Subsystem</td><td>Intake</td></tr>
             <tr><td>Part</td><td>Vectored guide wheels</td></tr>
             <tr><td>Process</td><td>FDM / PLA</td></tr>
@@ -158,13 +178,13 @@ footer{margin-top:20px;padding-top:16px;border-top:2px solid var(--ink);display:
           <div class="taped"><img src="shooter-cad3.jpg" onerror="this.src='https://placehold.co'"><div class="cap">FIG. D — ENVELOPE &amp; CLEARANCE REVIEW</div></div>
         </div>
         <aside class="notes">
-          <div style="font-family:monospace;font-size:.74rem;font-weight:800;color:var(--org);margin-bottom:4px">ITERATION 02 // SHOOTER</div>
+          <div style="font-family:monospace;font-size:.74rem;font-weight:800;color:var(--org);margin-bottom:4px">ITERATION 03 // SHOOTER</div>
           <h3>Shooter Iteration</h3>
           <p><strong>What We Had:</strong> Our original robot used an existing baseline shooter design that had noticeable flex during high-speed launches.</p>
           <p><strong>What We Changed:</strong> We designed and 3D-printed a new rigid shooter structure (Fig. A) across three CAD layout revisions (Figs. B–D), stiffening the frame to reduce unwanted movement and improve shot accuracy.</p>
           <p><strong>Problem:</strong> The new shooter assembly came out slightly too large to fit cleanly within our robot's mounting envelope.</p>
           <table>
-            <tr><td>Iteration</td><td>IT-02</td></tr>
+            <tr><td>Iteration</td><td>IT-03</td></tr>
             <tr><td>Subsystem</td><td>Shooter</td></tr>
             <tr><td>Part</td><td>Rigid shooter assembly</td></tr>
             <tr><td>Process</td><td>FDM / PLA</td></tr>
@@ -181,13 +201,13 @@ footer{margin-top:20px;padding-top:16px;border-top:2px solid var(--ink);display:
           <div class="taped"><img src="shooter-v3-test.jpg" onerror="this.src='https://placehold.co'"><div class="cap">FIG. D — ROBOT INTEGRATION &amp; TEST</div></div>
         </div>
         <aside class="notes">
-          <div style="font-family:monospace;font-size:.74rem;font-weight:800;color:var(--org);margin-bottom:4px">ITERATION 03 // SHOOTER</div>
+          <div style="font-family:monospace;font-size:.74rem;font-weight:800;color:var(--org);margin-bottom:4px">ITERATION 04 // SHOOTER</div>
           <h3>Compact Shooter Redesign</h3>
-          <p><strong>What We Had:</strong> Our IT-02 rigid shooter improved launch stability and accuracy, but its oversized footprint prevented it from mounting cleanly inside the robot's frame.</p>
+          <p><strong>What We Had:</strong> Our IT-03 rigid shooter improved launch stability and accuracy, but its oversized footprint prevented it from mounting cleanly inside the robot's frame.</p>
           <p><strong>What We Changed:</strong> We overhauled the shooter geometry in CAD (Figs. B–C) and printed a compact revision (Fig. A), trimming excess bulk and reshaping the housing while keeping the reinforced structure that eliminated flex.</p>
           <p><strong>Result:</strong> The redesigned shooter now clears surrounding subsystems and seats properly on the chassis without sacrificing shot consistency (Fig. D).</p>
           <table>
-            <tr><td>Iteration</td><td>IT-03</td></tr>
+            <tr><td>Iteration</td><td>IT-04</td></tr>
             <tr><td>Subsystem</td><td>Shooter</td></tr>
             <tr><td>Part</td><td>Compact rigid shooter</td></tr>
             <tr><td>Process</td><td>FDM / PLA</td></tr>
@@ -196,25 +216,711 @@ footer{margin-top:20px;padding-top:16px;border-top:2px solid var(--ink);display:
           <div class="next"><strong style="color:var(--blu);font-family:monospace;font-size:.75rem">NEXT STEPS</strong><br>Run full-field shooting consistency trials and fine-tune flywheel/launch angles for match play.</div>
         </aside>
       </div>
-      <div class="it-lay">
+      <div class="it-lay" style="margin-bottom:44px;padding-bottom:44px;border-bottom:1.5px dashed var(--bdr)">
+        <div class="grid2">
+          <div class="taped"><img src="shooter-printed.jpg" onerror="this.src='https://placehold.co'"><div class="cap">FIG. A — 3D-PRINTED SHOOTER PROTOTYPE</div></div>
+          <div class="taped"><img src="shooter-cad1.jpg" onerror="this.src='https://placehold.co'"><div class="cap">FIG. B — SHOOTER CAD DESIGN V1</div></div>
+          <div class="taped"><img src="shooter-cad2.jpg" onerror="this.src='https://placehold.co'"><div class="cap">FIG. C — RIGIDITY &amp; MOUNTING GEOMETRY</div></div>
+          <div class="taped"><img src="shooter-cad3.jpg" onerror="this.src='https://placehold.co'"><div class="cap">FIG. D — ENVELOPE &amp; CLEARANCE REVIEW</div></div>
+        </div>
+        <aside class="notes">
+          <div style="font-family:monospace;font-size:.74rem;font-weight:800;color:var(--org);margin-bottom:4px">ITERATION 03 // SHOOTER</div>
+          <h3>Shooter Iteration</h3>
+          <p><strong>What We Had:</strong> Our original robot used an existing baseline shooter design that had noticeable flex during high-speed launches.</p>
+          <p><strong>What We Changed:</strong> We designed and 3D-printed a new rigid shooter structure (Fig. A) across three CAD layout revisions (Figs. B–D), stiffening the frame to reduce unwanted movement and improve shot accuracy.</p>
+          <p><strong>Problem:</strong> The new shooter assembly came out slightly too large to fit cleanly within our robot's mounting envelope.</p>
+          <table>
+            <tr><td>Iteration</td><td>IT-03</td></tr>
+            <tr><td>Subsystem</td><td>Shooter</td></tr>
+            <tr><td>Part</td><td>Rigid shooter assembly</td></tr>
+            <tr><td>Process</td><td>FDM / PLA</td></tr>
+            <tr><td>Status</td><td>In fitment</td></tr>
+          </table>
+          <div class="next"><strong style="color:var(--blu);font-family:monospace;font-size:.75rem">NEXT STEPS</strong><br>Resize the shooter to make it smaller while keeping the improved stability and accuracy of the new design.</div>
+        </aside>
+      </div>
+      <div class="it-lay" style="margin-bottom:44px;padding-bottom:44px;border-bottom:1.5px dashed var(--bdr)">
+        <div class="grid2">
+          <div class="taped"><img src="shooter-v3-printed.jpg" onerror="this.src='https://placehold.co'"><div class="cap">FIG. A — COMPACT SHOOTER REDESIGN</div></div>
+          <div class="taped"><img src="shooter-v3-cad1.jpg" onerror="this.src='https://placehold.co'"><div class="cap">FIG. B — DOWNSIZED GEOMETRY CAD</div></div>
+          <div class="taped"><img src="shooter-v3-cad2.jpg" onerror="this.src='https://placehold.co'"><div class="cap">FIG. C — CHASSIS FITMENT &amp; MOUNTING</div></div>
+          <div class="taped"><img src="shooter-v3-test.jpg" onerror="this.src='https://placehold.co'"><div class="cap">FIG. D — ROBOT INTEGRATION &amp; TEST</div></div>
+        </div>
+        <aside class="notes">
+          <div style="font-family:monospace;font-size:.74rem;font-weight:800;color:var(--org);margin-bottom:4px">ITERATION 04 // SHOOTER</div>
+          <h3>Compact Shooter Redesign</h3>
+          <p><strong>What We Had:</strong> Our IT-03 rigid shooter improved launch stability and accuracy, but its oversized footprint prevented it from mounting cleanly inside the robot's frame.</p>
+          <p><strong>What We Changed:</strong> We overhauled the shooter geometry in CAD (Figs. B–C) and printed a compact revision (Fig. A), trimming excess bulk and reshaping the housing while keeping the reinforced structure that eliminated flex.</p>
+          <p><strong>Result:</strong> The redesigned shooter now clears surrounding subsystems and seats properly on the chassis without sacrificing shot consistency (Fig. D).</p>
+          <table>
+            <tr><td>Iteration</td><td>IT-04</td></tr>
+            <tr><td>Subsystem</td><td>Shooter</td></tr>
+            <tr><td>Part</td><td>Compact rigid shooter</td></tr>
+            <tr><td>Process</td><td>FDM / PLA</td></tr>
+            <tr><td>Status</td><td>Mounted &amp; testing</td></tr>
+          </table>
+          <div class="next"><strong style="color:var(--blu);font-family:monospace;font-size:.75rem">NEXT STEPS</strong><br>Run full-field shooting consistency trials and fine-tune flywheel/launch angles for match play.</div>
+        </aside>
+      </div>
+      <div class="it-lay" style="margin-bottom:44px;padding-bottom:44px;border-bottom:1.5px dashed var(--bdr)">
+        <div class="grid2">
+          <div class="taped"><img src="shooter-printed.jpg" onerror="this.src='https://placehold.co'"><div class="cap">FIG. A — 3D-PRINTED SHOOTER PROTOTYPE</div></div>
+          <div class="taped"><img src="shooter-cad1.jpg" onerror="this.src='https://placehold.co'"><div class="cap">FIG. B — SHOOTER CAD DESIGN V1</div></div>
+          <div class="taped"><img src="shooter-cad2.jpg" onerror="this.src='https://placehold.co'"><div class="cap">FIG. C — RIGIDITY &amp; MOUNTING GEOMETRY</div></div>
+          <div class="taped"><img src="shooter-cad3.jpg" onerror="this.src='https://placehold.co'"><div class="cap">FIG. D — ENVELOPE &amp; CLEARANCE REVIEW</div></div>
+        </div>
+        <aside class="notes">
+          <div style="font-family:monospace;font-size:.74rem;font-weight:800;color:var(--org);margin-bottom:4px">ITERATION 03 // SHOOTER</div>
+          <h3>Shooter Iteration</h3>
+          <p><strong>What We Had:</strong> Our original robot used an existing baseline shooter design that had noticeable flex during high-speed launches.</p>
+          <p><strong>What We Changed:</strong> We designed and 3D-printed a new rigid shooter structure (Fig. A) across three CAD layout revisions (Figs. B–D), stiffening the frame to reduce unwanted movement and improve shot accuracy.</p>
+          <p><strong>Problem:</strong> The new shooter assembly came out slightly too large to fit cleanly within our robot's mounting envelope.</p>
+          <table>
+            <tr><td>Iteration</td><td>IT-03</td></tr>
+            <tr><td>Subsystem</td><td>Shooter</td></tr>
+            <tr><td>Part</td><td>Rigid shooter assembly</td></tr>
+            <tr><td>Process</td><td>FDM / PLA</td></tr>
+            <tr><td>Status</td><td>In fitment</td></tr>
+          </table>
+          <div class="next"><strong style="color:var(--blu);font-family:monospace;font-size:.75rem">NEXT STEPS</strong><br>Resize the shooter to make it smaller while keeping the improved stability and accuracy of the new design.</div>
+        </aside>
+      </div>
+      <div class="it-lay" style="margin-bottom:44px;padding-bottom:44px;border-bottom:1.5px dashed var(--bdr)">
+        <div class="grid2">
+          <div class="taped"><img src="shooter-v3-printed.jpg" onerror="this.src='https://placehold.co'"><div class="cap">FIG. A — COMPACT SHOOTER REDESIGN</div></div>
+          <div class="taped"><img src="shooter-v3-cad1.jpg" onerror="this.src='https://placehold.co'"><div class="cap">FIG. B — DOWNSIZED GEOMETRY CAD</div></div>
+          <div class="taped"><img src="shooter-v3-cad2.jpg" onerror="this.src='https://placehold.co'"><div class="cap">FIG. C — CHASSIS FITMENT &amp; MOUNTING</div></div>
+          <div class="taped"><img src="shooter-v3-test.jpg" onerror="this.src='https://placehold.co'"><div class="cap">FIG. D — ROBOT INTEGRATION &amp; TEST</div></div>
+        </div>
+        <aside class="notes">
+          <div style="font-family:monospace;font-size:.74rem;font-weight:800;color:var(--org);margin-bottom:4px">ITERATION 04 // SHOOTER</div>
+          <h3>Compact Shooter Redesign</h3>
+          <p><strong>What We Had:</strong> Our IT-03 rigid shooter improved launch stability and accuracy, but its oversized footprint prevented it from mounting cleanly inside the robot's frame.</p>
+          <p><strong>What We Changed:</strong> We overhauled the shooter geometry in CAD (Figs. B–C) and printed a compact revision (Fig. A), trimming excess bulk and reshaping the housing while keeping the reinforced structure that eliminated flex.</p>
+          <p><strong>Result:</strong> The redesigned shooter now clears surrounding subsystems and seats properly on the chassis without sacrificing shot consistency (Fig. D).</p>
+          <table>
+            <tr><td>Iteration</td><td>IT-04</td></tr>
+            <tr><td>Subsystem</td><td>Shooter</td></tr>
+            <tr><td>Part</td><td>Compact rigid shooter</td></tr>
+            <tr><td>Process</td><td>FDM / PLA</td></tr>
+            <tr><td>Status</td><td>Mounted &amp; testing</td></tr>
+          </table>
+          <div class="next"><strong style="color:var(--blu);font-family:monospace;font-size:.75rem">NEXT STEPS</strong><br>Run full-field shooting consistency trials and fine-tune flywheel/launch angles for match play.</div>
+        </aside>
+      </div>
+      <div class="it-lay" style="margin-bottom:44px;padding-bottom:44px;border-bottom:1.5px dashed var(--bdr)">
+        <div class="grid2">
+          <div class="taped"><img src="shooter-printed.jpg" onerror="this.src='https://placehold.co'"><div class="cap">FIG. A — 3D-PRINTED SHOOTER PROTOTYPE</div></div>
+          <div class="taped"><img src="shooter-cad1.jpg" onerror="this.src='https://placehold.co'"><div class="cap">FIG. B — SHOOTER CAD DESIGN V1</div></div>
+          <div class="taped"><img src="shooter-cad2.jpg" onerror="this.src='https://placehold.co'"><div class="cap">FIG. C — RIGIDITY &amp; MOUNTING GEOMETRY</div></div>
+          <div class="taped"><img src="shooter-cad3.jpg" onerror="this.src='https://placehold.co'"><div class="cap">FIG. D — ENVELOPE &amp; CLEARANCE REVIEW</div></div>
+        </div>
+        <aside class="notes">
+          <div style="font-family:monospace;font-size:.74rem;font-weight:800;color:var(--org);margin-bottom:4px">ITERATION 03 // SHOOTER</div>
+          <h3>Shooter Iteration</h3>
+          <p><strong>What We Had:</strong> Our original robot used an existing baseline shooter design that had noticeable flex during high-speed launches.</p>
+          <p><strong>What We Changed:</strong> We designed and 3D-printed a new rigid shooter structure (Fig. A) across three CAD layout revisions (Figs. B–D), stiffening the frame to reduce unwanted movement and improve shot accuracy.</p>
+          <p><strong>Problem:</strong> The new shooter assembly came out slightly too large to fit cleanly within our robot's mounting envelope.</p>
+          <table>
+            <tr><td>Iteration</td><td>IT-03</td></tr>
+            <tr><td>Subsystem</td><td>Shooter</td></tr>
+            <tr><td>Part</td><td>Rigid shooter assembly</td></tr>
+            <tr><td>Process</td><td>FDM / PLA</td></tr>
+            <tr><td>Status</td><td>In fitment</td></tr>
+          </table>
+          <div class="next"><strong style="color:var(--blu);font-family:monospace;font-size:.75rem">NEXT STEPS</strong><br>Resize the shooter to make it smaller while keeping the improved stability and accuracy of the new design.</div>
+        </aside>
+      </div>
+      <div class="it-lay" style="margin-bottom:44px;padding-bottom:44px;border-bottom:1.5px dashed var(--bdr)">
+        <div class="grid2">
+          <div class="taped"><img src="shooter-v3-printed.jpg" onerror="this.src='https://placehold.co'"><div class="cap">FIG. A — COMPACT SHOOTER REDESIGN</div></div>
+          <div class="taped"><img src="shooter-v3-cad1.jpg" onerror="this.src='https://placehold.co'"><div class="cap">FIG. B — DOWNSIZED GEOMETRY CAD</div></div>
+          <div class="taped"><img src="shooter-v3-cad2.jpg" onerror="this.src='https://placehold.co'"><div class="cap">FIG. C — CHASSIS FITMENT &amp; MOUNTING</div></div>
+          <div class="taped"><img src="shooter-v3-test.jpg" onerror="this.src='https://placehold.co'"><div class="cap">FIG. D — ROBOT INTEGRATION &amp; TEST</div></div>
+        </div>
+        <aside class="notes">
+          <div style="font-family:monospace;font-size:.74rem;font-weight:800;color:var(--org);margin-bottom:4px">ITERATION 04 // SHOOTER</div>
+          <h3>Compact Shooter Redesign</h3>
+          <p><strong>What We Had:</strong> Our IT-03 rigid shooter improved launch stability and accuracy, but its oversized footprint prevented it from mounting cleanly inside the robot's frame.</p>
+          <p><strong>What We Changed:</strong> We overhauled the shooter geometry in CAD (Figs. B–C) and printed a compact revision (Fig. A), trimming excess bulk and reshaping the housing while keeping the reinforced structure that eliminated flex.</p>
+          <p><strong>Result:</strong> The redesigned shooter now clears surrounding subsystems and seats properly on the chassis without sacrificing shot consistency (Fig. D).</p>
+          <table>
+            <tr><td>Iteration</td><td>IT-04</td></tr>
+            <tr><td>Subsystem</td><td>Shooter</td></tr>
+            <tr><td>Part</td><td>Compact rigid shooter</td></tr>
+            <tr><td>Process</td><td>FDM / PLA</td></tr>
+            <tr><td>Status</td><td>Mounted &amp; testing</td></tr>
+          </table>
+          <div class="next"><strong style="color:var(--blu);font-family:monospace;font-size:.75rem">NEXT STEPS</strong><br>Run full-field shooting consistency trials and fine-tune flywheel/launch angles for match play.</div>
+        </aside>
+      </div>
+      <div class="it-lay" style="margin-bottom:44px;padding-bottom:44px;border-bottom:1.5px dashed var(--bdr)">
+        <div class="grid2">
+          <div class="taped"><img src="shooter-printed.jpg" onerror="this.src='https://placehold.co'"><div class="cap">FIG. A — 3D-PRINTED SHOOTER PROTOTYPE</div></div>
+          <div class="taped"><img src="shooter-cad1.jpg" onerror="this.src='https://placehold.co'"><div class="cap">FIG. B — SHOOTER CAD DESIGN V1</div></div>
+          <div class="taped"><img src="shooter-cad2.jpg" onerror="this.src='https://placehold.co'"><div class="cap">FIG. C — RIGIDITY &amp; MOUNTING GEOMETRY</div></div>
+          <div class="taped"><img src="shooter-cad3.jpg" onerror="this.src='https://placehold.co'"><div class="cap">FIG. D — ENVELOPE &amp; CLEARANCE REVIEW</div></div>
+        </div>
+        <aside class="notes">
+          <div style="font-family:monospace;font-size:.74rem;font-weight:800;color:var(--org);margin-bottom:4px">ITERATION 03 // SHOOTER</div>
+          <h3>Shooter Iteration</h3>
+          <p><strong>What We Had:</strong> Our original robot used an existing baseline shooter design that had noticeable flex during high-speed launches.</p>
+          <p><strong>What We Changed:</strong> We designed and 3D-printed a new rigid shooter structure (Fig. A) across three CAD layout revisions (Figs. B–D), stiffening the frame to reduce unwanted movement and improve shot accuracy.</p>
+          <p><strong>Problem:</strong> The new shooter assembly came out slightly too large to fit cleanly within our robot's mounting envelope.</p>
+          <table>
+            <tr><td>Iteration</td><td>IT-03</td></tr>
+            <tr><td>Subsystem</td><td>Shooter</td></tr>
+            <tr><td>Part</td><td>Rigid shooter assembly</td></tr>
+            <tr><td>Process</td><td>FDM / PLA</td></tr>
+            <tr><td>Status</td><td>In fitment</td></tr>
+          </table>
+          <div class="next"><strong style="color:var(--blu);font-family:monospace;font-size:.75rem">NEXT STEPS</strong><br>Resize the shooter to make it smaller while keeping the improved stability and accuracy of the new design.</div>
+        </aside>
+      </div>
+      <div class="it-lay" style="margin-bottom:44px;padding-bottom:44px;border-bottom:1.5px dashed var(--bdr)">
+        <div class="grid2">
+          <div class="taped"><img src="shooter-v3-printed.jpg" onerror="this.src='https://placehold.co'"><div class="cap">FIG. A — COMPACT SHOOTER REDESIGN</div></div>
+          <div class="taped"><img src="shooter-v3-cad1.jpg" onerror="this.src='https://placehold.co'"><div class="cap">FIG. B — DOWNSIZED GEOMETRY CAD</div></div>
+          <div class="taped"><img src="shooter-v3-cad2.jpg" onerror="this.src='https://placehold.co'"><div class="cap">FIG. C — CHASSIS FITMENT &amp; MOUNTING</div></div>
+          <div class="taped"><img src="shooter-v3-test.jpg" onerror="this.src='https://placehold.co'"><div class="cap">FIG. D — ROBOT INTEGRATION &amp; TEST</div></div>
+        </div>
+        <aside class="notes">
+          <div style="font-family:monospace;font-size:.74rem;font-weight:800;color:var(--org);margin-bottom:4px">ITERATION 04 // SHOOTER</div>
+          <h3>Compact Shooter Redesign</h3>
+          <p><strong>What We Had:</strong> Our IT-03 rigid shooter improved launch stability and accuracy, but its oversized footprint prevented it from mounting cleanly inside the robot's frame.</p>
+          <p><strong>What We Changed:</strong> We overhauled the shooter geometry in CAD (Figs. B–C) and printed a compact revision (Fig. A), trimming excess bulk and reshaping the housing while keeping the reinforced structure that eliminated flex.</p>
+          <p><strong>Result:</strong> The redesigned shooter now clears surrounding subsystems and seats properly on the chassis without sacrificing shot consistency (Fig. D).</p>
+          <table>
+            <tr><td>Iteration</td><td>IT-04</td></tr>
+            <tr><td>Subsystem</td><td>Shooter</td></tr>
+            <tr><td>Part</td><td>Compact rigid shooter</td></tr>
+            <tr><td>Process</td><td>FDM / PLA</td></tr>
+            <tr><td>Status</td><td>Mounted &amp; testing</td></tr>
+          </table>
+          <div class="next"><strong style="color:var(--blu);font-family:monospace;font-size:.75rem">NEXT STEPS</strong><br>Run full-field shooting consistency trials and fine-tune flywheel/launch angles for match play.</div>
+        </aside>
+      </div>
+v      <div class="it-lay" style="margin-bottom:44px;padding-bottom:44px;border-bottom:1.5px dashed var(--bdr)">
+        <div class="grid2">
+          <div class="taped"><img src="shooter-printed.jpg" onerror="this.src='https://placehold.co'"><div class="cap">FIG. A — 3D-PRINTED SHOOTER PROTOTYPE</div></div>
+          <div class="taped"><img src="shooter-cad1.jpg" onerror="this.src='https://placehold.co'"><div class="cap">FIG. B — SHOOTER CAD DESIGN V1</div></div>
+          <div class="taped"><img src="shooter-cad2.jpg" onerror="this.src='https://placehold.co'"><div class="cap">FIG. C — RIGIDITY &amp; MOUNTING GEOMETRY</div></div>
+          <div class="taped"><img src="shooter-cad3.jpg" onerror="this.src='https://placehold.co'"><div class="cap">FIG. D — ENVELOPE &amp; CLEARANCE REVIEW</div></div>
+        </div>
+        <aside class="notes">
+          <div style="font-family:monospace;font-size:.74rem;font-weight:800;color:var(--org);margin-bottom:4px">ITERATION 03 // SHOOTER</div>
+          <h3>Shooter Iteration</h3>
+          <p><strong>What We Had:</strong> Our original robot used an existing baseline shooter design that had noticeable flex during high-speed launches.</p>
+          <p><strong>What We Changed:</strong> We designed and 3D-printed a new rigid shooter structure (Fig. A) across three CAD layout revisions (Figs. B–D), stiffening the frame to reduce unwanted movement and improve shot accuracy.</p>
+          <p><strong>Problem:</strong> The new shooter assembly came out slightly too large to fit cleanly within our robot's mounting envelope.</p>
+          <table>
+            <tr><td>Iteration</td><td>IT-03</td></tr>
+            <tr><td>Subsystem</td><td>Shooter</td></tr>
+            <tr><td>Part</td><td>Rigid shooter assembly</td></tr>
+            <tr><td>Process</td><td>FDM / PLA</td></tr>
+            <tr><td>Status</td><td>In fitment</td></tr>
+          </table>
+          <div class="next"><strong style="color:var(--blu);font-family:monospace;font-size:.75rem">NEXT STEPS</strong><br>Resize the shooter to make it smaller while keeping the improved stability and accuracy of the new design.</div>
+        </aside>
+      </div>
+      <div class="it-lay" style="margin-bottom:44px;padding-bottom:44px;border-bottom:1.5px dashed var(--bdr)">
+        <div class="grid2">
+          <div class="taped"><img src="shooter-v3-printed.jpg" onerror="this.src='https://placehold.co'"><div class="cap">FIG. A — COMPACT SHOOTER REDESIGN</div></div>
+          <div class="taped"><img src="shooter-v3-cad1.jpg" onerror="this.src='https://placehold.co'"><div class="cap">FIG. B — DOWNSIZED GEOMETRY CAD</div></div>
+          <div class="taped"><img src="shooter-v3-cad2.jpg" onerror="this.src='https://placehold.co'"><div class="cap">FIG. C — CHASSIS FITMENT &amp; MOUNTING</div></div>
+          <div class="taped"><img src="shooter-v3-test.jpg" onerror="this.src='https://placehold.co'"><div class="cap">FIG. D — ROBOT INTEGRATION &amp; TEST</div></div>
+        </div>
+        <aside class="notes">
+          <div style="font-family:monospace;font-size:.74rem;font-weight:800;color:var(--org);margin-bottom:4px">ITERATION 04 // SHOOTER</div>
+          <h3>Compact Shooter Redesign</h3>
+          <p><strong>What We Had:</strong> Our IT-03 rigid shooter improved launch stability and accuracy, but its oversized footprint prevented it from mounting cleanly inside the robot's frame.</p>
+          <p><strong>What We Changed:</strong> We overhauled the shooter geometry in CAD (Figs. B–C) and printed a compact revision (Fig. A), trimming excess bulk and reshaping the housing while keeping the reinforced structure that eliminated flex.</p>
+          <p><strong>Result:</strong> The redesigned shooter now clears surrounding subsystems and seats properly on the chassis without sacrificing shot consistency (Fig. D).</p>
+          <table>
+            <tr><td>Iteration</td><td>IT-04</td></tr>
+            <tr><td>Subsystem</td><td>Shooter</td></tr>
+            <tr><td>Part</td><td>Compact rigid shooter</td></tr>
+            <tr><td>Process</td><td>FDM / PLA</td></tr>
+            <tr><td>Status</td><td>Mounted &amp; testing</td></tr>
+          </table>
+          <div class="next"><strong style="color:var(--blu);font-family:monospace;font-size:.75rem">NEXT STEPS</strong><br>Run full-field shooting consistency trials and fine-tune flywheel/launch angles for match play.</div>
+        </aside>
+      </div>
+      <div class="it-lay" style="margin-bottom:44px;padding-bottom:44px;border-bottom:1.5px dashed var(--bdr)">
+        <div class="grid2">
+          <div class="taped"><img src="shooter-printed.jpg" onerror="this.src='https://placehold.co'"><div class="cap">FIG. A — 3D-PRINTED SHOOTER PROTOTYPE</div></div>
+          <div class="taped"><img src="shooter-cad1.jpg" onerror="this.src='https://placehold.co'"><div class="cap">FIG. B — SHOOTER CAD DESIGN V1</div></div>
+          <div class="taped"><img src="shooter-cad2.jpg" onerror="this.src='https://placehold.co'"><div class="cap">FIG. C — RIGIDITY &amp; MOUNTING GEOMETRY</div></div>
+          <div class="taped"><img src="shooter-cad3.jpg" onerror="this.src='https://placehold.co'"><div class="cap">FIG. D — ENVELOPE &amp; CLEARANCE REVIEW</div></div>
+        </div>
+        <aside class="notes">
+          <div style="font-family:monospace;font-size:.74rem;font-weight:800;color:var(--org);margin-bottom:4px">ITERATION 03 // SHOOTER</div>
+          <h3>Shooter Iteration</h3>
+          <p><strong>What We Had:</strong> Our original robot used an existing baseline shooter design that had noticeable flex during high-speed launches.</p>
+          <p><strong>What We Changed:</strong> We designed and 3D-printed a new rigid shooter structure (Fig. A) across three CAD layout revisions (Figs. B–D), stiffening the frame to reduce unwanted movement and improve shot accuracy.</p>
+          <p><strong>Problem:</strong> The new shooter assembly came out slightly too large to fit cleanly within our robot's mounting envelope.</p>
+          <table>
+            <tr><td>Iteration</td><td>IT-03</td></tr>
+            <tr><td>Subsystem</td><td>Shooter</td></tr>
+            <tr><td>Part</td><td>Rigid shooter assembly</td></tr>
+            <tr><td>Process</td><td>FDM / PLA</td></tr>
+            <tr><td>Status</td><td>In fitment</td></tr>
+          </table>
+          <div class="next"><strong style="color:var(--blu);font-family:monospace;font-size:.75rem">NEXT STEPS</strong><br>Resize the shooter to make it smaller while keeping the improved stability and accuracy of the new design.</div>
+        </aside>
+      </div>
+      <div class="it-lay" style="margin-bottom:44px;padding-bottom:44px;border-bottom:1.5px dashed var(--bdr)">
+        <div class="grid2">
+          <div class="taped"><img src="shooter-v3-printed.jpg" onerror="this.src='https://placehold.co'"><div class="cap">FIG. A — COMPACT SHOOTER REDESIGN</div></div>
+          <div class="taped"><img src="shooter-v3-cad1.jpg" onerror="this.src='https://placehold.co'"><div class="cap">FIG. B — DOWNSIZED GEOMETRY CAD</div></div>
+          <div class="taped"><img src="shooter-v3-cad2.jpg" onerror="this.src='https://placehold.co'"><div class="cap">FIG. C — CHASSIS FITMENT &amp; MOUNTING</div></div>
+          <div class="taped"><img src="shooter-v3-test.jpg" onerror="this.src='https://placehold.co'"><div class="cap">FIG. D — ROBOT INTEGRATION &amp; TEST</div></div>
+        </div>
+        <aside class="notes">
+          <div style="font-family:monospace;font-size:.74rem;font-weight:800;color:var(--org);margin-bottom:4px">ITERATION 04 // SHOOTER</div>
+          <h3>Compact Shooter Redesign</h3>
+          <p><strong>What We Had:</strong> Our IT-03 rigid shooter improved launch stability and accuracy, but its oversized footprint prevented it from mounting cleanly inside the robot's frame.</p>
+          <p><strong>What We Changed:</strong> We overhauled the shooter geometry in CAD (Figs. B–C) and printed a compact revision (Fig. A), trimming excess bulk and reshaping the housing while keeping the reinforced structure that eliminated flex.</p>
+          <p><strong>Result:</strong> The redesigned shooter now clears surrounding subsystems and seats properly on the chassis without sacrificing shot consistency (Fig. D).</p>
+          <table>
+            <tr><td>Iteration</td><td>IT-04</td></tr>
+            <tr><td>Subsystem</td><td>Shooter</td></tr>
+            <tr><td>Part</td><td>Compact rigid shooter</td></tr>
+            <tr><td>Process</td><td>FDM / PLA</td></tr>
+            <tr><td>Status</td><td>Mounted &amp; testing</td></tr>
+          </table>
+          <div class="next"><strong style="color:var(--blu);font-family:monospace;font-size:.75rem">NEXT STEPS</strong><br>Run full-field shooting consistency trials and fine-tune flywheel/launch angles for match play.</div>
+        </aside>
+      </div>
+      <div class="it-lay" style="margin-bottom:44px;padding-bottom:44px;border-bottom:1.5px dashed var(--bdr)">
+        <div class="grid2">
+          <div class="taped"><img src="shooter-printed.jpg" onerror="this.src='https://placehold.co'"><div class="cap">FIG. A — 3D-PRINTED SHOOTER PROTOTYPE</div></div>
+          <div class="taped"><img src="shooter-cad1.jpg" onerror="this.src='https://placehold.co'"><div class="cap">FIG. B — SHOOTER CAD DESIGN V1</div></div>
+          <div class="taped"><img src="shooter-cad2.jpg" onerror="this.src='https://placehold.co'"><div class="cap">FIG. C — RIGIDITY &amp; MOUNTING GEOMETRY</div></div>
+          <div class="taped"><img src="shooter-cad3.jpg" onerror="this.src='https://placehold.co'"><div class="cap">FIG. D — ENVELOPE &amp; CLEARANCE REVIEW</div></div>
+        </div>
+        <aside class="notes">
+          <div style="font-family:monospace;font-size:.74rem;font-weight:800;color:var(--org);margin-bottom:4px">ITERATION 03 // SHOOTER</div>
+          <h3>Shooter Iteration</h3>
+          <p><strong>What We Had:</strong> Our original robot used an existing baseline shooter design that had noticeable flex during high-speed launches.</p>
+          <p><strong>What We Changed:</strong> We designed and 3D-printed a new rigid shooter structure (Fig. A) across three CAD layout revisions (Figs. B–D), stiffening the frame to reduce unwanted movement and improve shot accuracy.</p>
+          <p><strong>Problem:</strong> The new shooter assembly came out slightly too large to fit cleanly within our robot's mounting envelope.</p>
+          <table>
+            <tr><td>Iteration</td><td>IT-03</td></tr>
+            <tr><td>Subsystem</td><td>Shooter</td></tr>
+            <tr><td>Part</td><td>Rigid shooter assembly</td></tr>
+            <tr><td>Process</td><td>FDM / PLA</td></tr>
+            <tr><td>Status</td><td>In fitment</td></tr>
+          </table>
+          <div class="next"><strong style="color:var(--blu);font-family:monospace;font-size:.75rem">NEXT STEPS</strong><br>Resize the shooter to make it smaller while keeping the improved stability and accuracy of the new design.</div>
+        </aside>
+      </div>
+      <div class="it-lay" style="margin-bottom:44px;padding-bottom:44px;border-bottom:1.5px dashed var(--bdr)">
+        <div class="grid2">
+          <div class="taped"><img src="shooter-v3-printed.jpg" onerror="this.src='https://placehold.co'"><div class="cap">FIG. A — COMPACT SHOOTER REDESIGN</div></div>
+          <div class="taped"><img src="shooter-v3-cad1.jpg" onerror="this.src='https://placehold.co'"><div class="cap">FIG. B — DOWNSIZED GEOMETRY CAD</div></div>
+          <div class="taped"><img src="shooter-v3-cad2.jpg" onerror="this.src='https://placehold.co'"><div class="cap">FIG. C — CHASSIS FITMENT &amp; MOUNTING</div></div>
+          <div class="taped"><img src="shooter-v3-test.jpg" onerror="this.src='https://placehold.co'"><div class="cap">FIG. D — ROBOT INTEGRATION &amp; TEST</div></div>
+        </div>
+        <aside class="notes">
+          <div style="font-family:monospace;font-size:.74rem;font-weight:800;color:var(--org);margin-bottom:4px">ITERATION 04 // SHOOTER</div>
+          <h3>Compact Shooter Redesign</h3>
+          <p><strong>What We Had:</strong> Our IT-03 rigid shooter improved launch stability and accuracy, but its oversized footprint prevented it from mounting cleanly inside the robot's frame.</p>
+          <p><strong>What We Changed:</strong> We overhauled the shooter geometry in CAD (Figs. B–C) and printed a compact revision (Fig. A), trimming excess bulk and reshaping the housing while keeping the reinforced structure that eliminated flex.</p>
+          <p><strong>Result:</strong> The redesigned shooter now clears surrounding subsystems and seats properly on the chassis without sacrificing shot consistency (Fig. D).</p>
+          <table>
+            <tr><td>Iteration</td><td>IT-04</td></tr>
+            <tr><td>Subsystem</td><td>Shooter</td></tr>
+            <tr><td>Part</td><td>Compact rigid shooter</td></tr>
+            <tr><td>Process</td><td>FDM / PLA</td></tr>
+            <tr><td>Status</td><td>Mounted &amp; testing</td></tr>
+          </table>
+          <div class="next"><strong style="color:var(--blu);font-family:monospace;font-size:.75rem">NEXT STEPS</strong><br>Run full-field shooting consistency trials and fine-tune flywheel/launch angles for match play.</div>
+        </aside>
+      </div>
+      <div class="it-lay" style="margin-bottom:44px;padding-bottom:44px;border-bottom:1.5px dashed var(--bdr)">
+        <div class="grid2">
+          <div class="taped"><img src="shooter-printed.jpg" onerror="this.src='https://placehold.co'"><div class="cap">FIG. A — 3D-PRINTED SHOOTER PROTOTYPE</div></div>
+          <div class="taped"><img src="shooter-cad1.jpg" onerror="this.src='https://placehold.co'"><div class="cap">FIG. B — SHOOTER CAD DESIGN V1</div></div>
+          <div class="taped"><img src="shooter-cad2.jpg" onerror="this.src='https://placehold.co'"><div class="cap">FIG. C — RIGIDITY &amp; MOUNTING GEOMETRY</div></div>
+          <div class="taped"><img src="shooter-cad3.jpg" onerror="this.src='https://placehold.co'"><div class="cap">FIG. D — ENVELOPE &amp; CLEARANCE REVIEW</div></div>
+        </div>
+        <aside class="notes">
+          <div style="font-family:monospace;font-size:.74rem;font-weight:800;color:var(--org);margin-bottom:4px">ITERATION 03 // SHOOTER</div>
+          <h3>Shooter Iteration</h3>
+          <p><strong>What We Had:</strong> Our original robot used an existing baseline shooter design that had noticeable flex during high-speed launches.</p>
+          <p><strong>What We Changed:</strong> We designed and 3D-printed a new rigid shooter structure (Fig. A) across three CAD layout revisions (Figs. B–D), stiffening the frame to reduce unwanted movement and improve shot accuracy.</p>
+          <p><strong>Problem:</strong> The new shooter assembly came out slightly too large to fit cleanly within our robot's mounting envelope.</p>
+          <table>
+            <tr><td>Iteration</td><td>IT-03</td></tr>
+            <tr><td>Subsystem</td><td>Shooter</td></tr>
+            <tr><td>Part</td><td>Rigid shooter assembly</td></tr>
+            <tr><td>Process</td><td>FDM / PLA</td></tr>
+            <tr><td>Status</td><td>In fitment</td></tr>
+          </table>
+          <div class="next"><strong style="color:var(--blu);font-family:monospace;font-size:.75rem">NEXT STEPS</strong><br>Resize the shooter to make it smaller while keeping the improved stability and accuracy of the new design.</div>
+        </aside>
+      </div>
+      <div class="it-lay" style="margin-bottom:44px;padding-bottom:44px;border-bottom:1.5px dashed var(--bdr)">
+        <div class="grid2">
+          <div class="taped"><img src="shooter-v3-printed.jpg" onerror="this.src='https://placehold.co'"><div class="cap">FIG. A — COMPACT SHOOTER REDESIGN</div></div>
+          <div class="taped"><img src="shooter-v3-cad1.jpg" onerror="this.src='https://placehold.co'"><div class="cap">FIG. B — DOWNSIZED GEOMETRY CAD</div></div>
+          <div class="taped"><img src="shooter-v3-cad2.jpg" onerror="this.src='https://placehold.co'"><div class="cap">FIG. C — CHASSIS FITMENT &amp; MOUNTING</div></div>
+          <div class="taped"><img src="shooter-v3-test.jpg" onerror="this.src='https://placehold.co'"><div class="cap">FIG. D — ROBOT INTEGRATION &amp; TEST</div></div>
+        </div>
+        <aside class="notes">
+          <div style="font-family:monospace;font-size:.74rem;font-weight:800;color:var(--org);margin-bottom:4px">ITERATION 04 // SHOOTER</div>
+          <h3>Compact Shooter Redesign</h3>
+          <p><strong>What We Had:</strong> Our IT-03 rigid shooter improved launch stability and accuracy, but its oversized footprint prevented it from mounting cleanly inside the robot's frame.</p>
+          <p><strong>What We Changed:</strong> We overhauled the shooter geometry in CAD (Figs. B–C) and printed a compact revision (Fig. A), trimming excess bulk and reshaping the housing while keeping the reinforced structure that eliminated flex.</p>
+          <p><strong>Result:</strong> The redesigned shooter now clears surrounding subsystems and seats properly on the chassis without sacrificing shot consistency (Fig. D).</p>
+          <table>
+            <tr><td>Iteration</td><td>IT-04</td></tr>
+            <tr><td>Subsystem</td><td>Shooter</td></tr>
+            <tr><td>Part</td><td>Compact rigid shooter</td></tr>
+            <tr><td>Process</td><td>FDM / PLA</td></tr>
+            <tr><td>Status</td><td>Mounted &amp; testing</td></tr>
+          </table>
+          <div class="next"><strong style="color:var(--blu);font-family:monospace;font-size:.75rem">NEXT STEPS</strong><br>Run full-field shooting consistency trials and fine-tune flywheel/launch angles for match play.</div>
+        </aside>
+      </div>
+      <div class="it-lay" style="margin-bottom:44px;padding-bottom:44px;border-bottom:1.5px dashed var(--bdr)">
+        <div class="grid2">
+          <div class="taped"><img src="shooter-printed.jpg" onerror="this.src='https://placehold.co'"><div class="cap">FIG. A — 3D-PRINTED SHOOTER PROTOTYPE</div></div>
+          <div class="taped"><img src="shooter-cad1.jpg" onerror="this.src='https://placehold.co'"><div class="cap">FIG. B — SHOOTER CAD DESIGN V1</div></div>
+          <div class="taped"><img src="shooter-cad2.jpg" onerror="this.src='https://placehold.co'"><div class="cap">FIG. C — RIGIDITY &amp; MOUNTING GEOMETRY</div></div>
+          <div class="taped"><img src="shooter-cad3.jpg" onerror="this.src='https://placehold.co'"><div class="cap">FIG. D — ENVELOPE &amp; CLEARANCE REVIEW</div></div>
+        </div>
+        <aside class="notes">
+          <div style="font-family:monospace;font-size:.74rem;font-weight:800;color:var(--org);margin-bottom:4px">ITERATION 03 // SHOOTER</div>
+          <h3>Shooter Iteration</h3>
+          <p><strong>What We Had:</strong> Our original robot used an existing baseline shooter design that had noticeable flex during high-speed launches.</p>
+          <p><strong>What We Changed:</strong> We designed and 3D-printed a new rigid shooter structure (Fig. A) across three CAD layout revisions (Figs. B–D), stiffening the frame to reduce unwanted movement and improve shot accuracy.</p>
+          <p><strong>Problem:</strong> The new shooter assembly came out slightly too large to fit cleanly within our robot's mounting envelope.</p>
+          <table>
+            <tr><td>Iteration</td><td>IT-03</td></tr>
+            <tr><td>Subsystem</td><td>Shooter</td></tr>
+            <tr><td>Part</td><td>Rigid shooter assembly</td></tr>
+            <tr><td>Process</td><td>FDM / PLA</td></tr>
+            <tr><td>Status</td><td>In fitment</td></tr>
+          </table>
+          <div class="next"><strong style="color:var(--blu);font-family:monospace;font-size:.75rem">NEXT STEPS</strong><br>Resize the shooter to make it smaller while keeping the improved stability and accuracy of the new design.</div>
+        </aside>
+      </div>
+      <div class="it-lay" style="margin-bottom:44px;padding-bottom:44px;border-bottom:1.5px dashed var(--bdr)">
+        <div class="grid2">
+          <div class="taped"><img src="shooter-v3-printed.jpg" onerror="this.src='https://placehold.co'"><div class="cap">FIG. A — COMPACT SHOOTER REDESIGN</div></div>
+          <div class="taped"><img src="shooter-v3-cad1.jpg" onerror="this.src='https://placehold.co'"><div class="cap">FIG. B — DOWNSIZED GEOMETRY CAD</div></div>
+          <div class="taped"><img src="shooter-v3-cad2.jpg" onerror="this.src='https://placehold.co'"><div class="cap">FIG. C — CHASSIS FITMENT &amp; MOUNTING</div></div>
+          <div class="taped"><img src="shooter-v3-test.jpg" onerror="this.src='https://placehold.co'"><div class="cap">FIG. D — ROBOT INTEGRATION &amp; TEST</div></div>
+        </div>
+        <aside class="notes">
+          <div style="font-family:monospace;font-size:.74rem;font-weight:800;color:var(--org);margin-bottom:4px">ITERATION 04 // SHOOTER</div>
+          <h3>Compact Shooter Redesign</h3>
+          <p><strong>What We Had:</strong> Our IT-03 rigid shooter improved launch stability and accuracy, but its oversized footprint prevented it from mounting cleanly inside the robot's frame.</p>
+          <p><strong>What We Changed:</strong> We overhauled the shooter geometry in CAD (Figs. B–C) and printed a compact revision (Fig. A), trimming excess bulk and reshaping the housing while keeping the reinforced structure that eliminated flex.</p>
+          <p><strong>Result:</strong> The redesigned shooter now clears surrounding subsystems and seats properly on the chassis without sacrificing shot consistency (Fig. D).</p>
+          <table>
+            <tr><td>Iteration</td><td>IT-04</td></tr>
+            <tr><td>Subsystem</td><td>Shooter</td></tr>
+            <tr><td>Part</td><td>Compact rigid shooter</td></tr>
+            <tr><td>Process</td><td>FDM / PLA</td></tr>
+            <tr><td>Status</td><td>Mounted &amp; testing</td></tr>
+          </table>
+          <div class="next"><strong style="color:var(--blu);font-family:monospace;font-size:.75rem">NEXT STEPS</strong><br>Run full-field shooting consistency trials and fine-tune flywheel/launch angles for match play.</div>
+        </aside>
+      </div>
+      <div class="it-lay" style="margin-bottom:44px;padding-bottom:44px;border-bottom:1.5px dashed var(--bdr)">
+        <div class="grid2">
+          <div class="taped"><img src="shooter-printed.jpg" onerror="this.src='https://placehold.co'"><div class="cap">FIG. A — 3D-PRINTED SHOOTER PROTOTYPE</div></div>
+          <div class="taped"><img src="shooter-cad1.jpg" onerror="this.src='https://placehold.co'"><div class="cap">FIG. B — SHOOTER CAD DESIGN V1</div></div>
+          <div class="taped"><img src="shooter-cad2.jpg" onerror="this.src='https://placehold.co'"><div class="cap">FIG. C — RIGIDITY &amp; MOUNTING GEOMETRY</div></div>
+          <div class="taped"><img src="shooter-cad3.jpg" onerror="this.src='https://placehold.co'"><div class="cap">FIG. D — ENVELOPE &amp; CLEARANCE REVIEW</div></div>
+        </div>
+        <aside class="notes">
+          <div style="font-family:monospace;font-size:.74rem;font-weight:800;color:var(--org);margin-bottom:4px">ITERATION 03 // SHOOTER</div>
+          <h3>Shooter Iteration</h3>
+          <p><strong>What We Had:</strong> Our original robot used an existing baseline shooter design that had noticeable flex during high-speed launches.</p>
+          <p><strong>What We Changed:</strong> We designed and 3D-printed a new rigid shooter structure (Fig. A) across three CAD layout revisions (Figs. B–D), stiffening the frame to reduce unwanted movement and improve shot accuracy.</p>
+          <p><strong>Problem:</strong> The new shooter assembly came out slightly too large to fit cleanly within our robot's mounting envelope.</p>
+          <table>
+            <tr><td>Iteration</td><td>IT-03</td></tr>
+            <tr><td>Subsystem</td><td>Shooter</td></tr>
+            <tr><td>Part</td><td>Rigid shooter assembly</td></tr>
+            <tr><td>Process</td><td>FDM / PLA</td></tr>
+            <tr><td>Status</td><td>In fitment</td></tr>
+          </table>
+          <div class="next"><strong style="color:var(--blu);font-family:monospace;font-size:.75rem">NEXT STEPS</strong><br>Resize the shooter to make it smaller while keeping the improved stability and accuracy of the new design.</div>
+        </aside>
+      </div>
+      <div class="it-lay" style="margin-bottom:44px;padding-bottom:44px;border-bottom:1.5px dashed var(--bdr)">
+        <div class="grid2">
+          <div class="taped"><img src="shooter-v3-printed.jpg" onerror="this.src='https://placehold.co'"><div class="cap">FIG. A — COMPACT SHOOTER REDESIGN</div></div>
+          <div class="taped"><img src="shooter-v3-cad1.jpg" onerror="this.src='https://placehold.co'"><div class="cap">FIG. B — DOWNSIZED GEOMETRY CAD</div></div>
+          <div class="taped"><img src="shooter-v3-cad2.jpg" onerror="this.src='https://placehold.co'"><div class="cap">FIG. C — CHASSIS FITMENT &amp; MOUNTING</div></div>
+          <div class="taped"><img src="shooter-v3-test.jpg" onerror="this.src='https://placehold.co'"><div class="cap">FIG. D — ROBOT INTEGRATION &amp; TEST</div></div>
+        </div>
+        <aside class="notes">
+          <div style="font-family:monospace;font-size:.74rem;font-weight:800;color:var(--org);margin-bottom:4px">ITERATION 04 // SHOOTER</div>
+          <h3>Compact Shooter Redesign</h3>
+          <p><strong>What We Had:</strong> Our IT-03 rigid shooter improved launch stability and accuracy, but its oversized footprint prevented it from mounting cleanly inside the robot's frame.</p>
+          <p><strong>What We Changed:</strong> We overhauled the shooter geometry in CAD (Figs. B–C) and printed a compact revision (Fig. A), trimming excess bulk and reshaping the housing while keeping the reinforced structure that eliminated flex.</p>
+          <p><strong>Result:</strong> The redesigned shooter now clears surrounding subsystems and seats properly on the chassis without sacrificing shot consistency (Fig. D).</p>
+          <table>
+            <tr><td>Iteration</td><td>IT-04</td></tr>
+            <tr><td>Subsystem</td><td>Shooter</td></tr>
+            <tr><td>Part</td><td>Compact rigid shooter</td></tr>
+            <tr><td>Process</td><td>FDM / PLA</td></tr>
+            <tr><td>Status</td><td>Mounted &amp; testing</td></tr>
+          </table>
+          <div class="next"><strong style="color:var(--blu);font-family:monospace;font-size:.75rem">NEXT STEPS</strong><br>Run full-field shooting consistency trials and fine-tune flywheel/launch angles for match play.</div>
+        </aside>
+      </div>
+      <div class="it-lay" style="margin-bottom:44px;padding-bottom:44px;border-bottom:1.5px dashed var(--bdr)">
+        <div class="grid2">
+          <div class="taped"><img src="shooter-printed.jpg" onerror="this.src='https://placehold.co'"><div class="cap">FIG. A — 3D-PRINTED SHOOTER PROTOTYPE</div></div>
+          <div class="taped"><img src="shooter-cad1.jpg" onerror="this.src='https://placehold.co'"><div class="cap">FIG. B — SHOOTER CAD DESIGN V1</div></div>
+          <div class="taped"><img src="shooter-cad2.jpg" onerror="this.src='https://placehold.co'"><div class="cap">FIG. C — RIGIDITY &amp; MOUNTING GEOMETRY</div></div>
+          <div class="taped"><img src="shooter-cad3.jpg" onerror="this.src='https://placehold.co'"><div class="cap">FIG. D — ENVELOPE &amp; CLEARANCE REVIEW</div></div>
+        </div>
+        <aside class="notes">
+          <div style="font-family:monospace;font-size:.74rem;font-weight:800;color:var(--org);margin-bottom:4px">ITERATION 03 // SHOOTER</div>
+          <h3>Shooter Iteration</h3>
+          <p><strong>What We Had:</strong> Our original robot used an existing baseline shooter design that had noticeable flex during high-speed launches.</p>
+          <p><strong>What We Changed:</strong> We designed and 3D-printed a new rigid shooter structure (Fig. A) across three CAD layout revisions (Figs. B–D), stiffening the frame to reduce unwanted movement and improve shot accuracy.</p>
+          <p><strong>Problem:</strong> The new shooter assembly came out slightly too large to fit cleanly within our robot's mounting envelope.</p>
+          <table>
+            <tr><td>Iteration</td><td>IT-03</td></tr>
+            <tr><td>Subsystem</td><td>Shooter</td></tr>
+            <tr><td>Part</td><td>Rigid shooter assembly</td></tr>
+            <tr><td>Process</td><td>FDM / PLA</td></tr>
+            <tr><td>Status</td><td>In fitment</td></tr>
+          </table>
+          <div class="next"><strong style="color:var(--blu);font-family:monospace;font-size:.75rem">NEXT STEPS</strong><br>Resize the shooter to make it smaller while keeping the improved stability and accuracy of the new design.</div>
+        </aside>
+      </div>
+      <div class="it-lay" style="margin-bottom:44px;padding-bottom:44px;border-bottom:1.5px dashed var(--bdr)">
+        <div class="grid2">
+          <div class="taped"><img src="shooter-v3-printed.jpg" onerror="this.src='https://placehold.co'"><div class="cap">FIG. A — COMPACT SHOOTER REDESIGN</div></div>
+          <div class="taped"><img src="shooter-v3-cad1.jpg" onerror="this.src='https://placehold.co'"><div class="cap">FIG. B — DOWNSIZED GEOMETRY CAD</div></div>
+          <div class="taped"><img src="shooter-v3-cad2.jpg" onerror="this.src='https://placehold.co'"><div class="cap">FIG. C — CHASSIS FITMENT &amp; MOUNTING</div></div>
+          <div class="taped"><img src="shooter-v3-test.jpg" onerror="this.src='https://placehold.co'"><div class="cap">FIG. D — ROBOT INTEGRATION &amp; TEST</div></div>
+        </div>
+        <aside class="notes">
+          <div style="font-family:monospace;font-size:.74rem;font-weight:800;color:var(--org);margin-bottom:4px">ITERATION 04 // SHOOTER</div>
+          <h3>Compact Shooter Redesign</h3>
+          <p><strong>What We Had:</strong> Our IT-03 rigid shooter improved launch stability and accuracy, but its oversized footprint prevented it from mounting cleanly inside the robot's frame.</p>
+          <p><strong>What We Changed:</strong> We overhauled the shooter geometry in CAD (Figs. B–C) and printed a compact revision (Fig. A), trimming excess bulk and reshaping the housing while keeping the reinforced structure that eliminated flex.</p>
+          <p><strong>Result:</strong> The redesigned shooter now clears surrounding subsystems and seats properly on the chassis without sacrificing shot consistency (Fig. D).</p>
+          <table>
+            <tr><td>Iteration</td><td>IT-04</td></tr>
+            <tr><td>Subsystem</td><td>Shooter</td></tr>
+            <tr><td>Part</td><td>Compact rigid shooter</td></tr>
+            <tr><td>Process</td><td>FDM / PLA</td></tr>
+            <tr><td>Status</td><td>Mounted &amp; testing</td></tr>
+          </table>
+          <div class="next"><strong style="color:var(--blu);font-family:monospace;font-size:.75rem">NEXT STEPS</strong><br>Run full-field shooting consistency trials and fine-tune flywheel/launch angles for match play.</div>
+        </aside>
+      </div>
+      <div class="it-lay" style="margin-bottom:44px;padding-bottom:44px;border-bottom:1.5px dashed var(--bdr)">
+        <div class="grid2">
+          <div class="taped"><img src="shooter-printed.jpg" onerror="this.src='https://placehold.co'"><div class="cap">FIG. A — 3D-PRINTED SHOOTER PROTOTYPE</div></div>
+          <div class="taped"><img src="shooter-cad1.jpg" onerror="this.src='https://placehold.co'"><div class="cap">FIG. B — SHOOTER CAD DESIGN V1</div></div>
+          <div class="taped"><img src="shooter-cad2.jpg" onerror="this.src='https://placehold.co'"><div class="cap">FIG. C — RIGIDITY &amp; MOUNTING GEOMETRY</div></div>
+          <div class="taped"><img src="shooter-cad3.jpg" onerror="this.src='https://placehold.co'"><div class="cap">FIG. D — ENVELOPE &amp; CLEARANCE REVIEW</div></div>
+        </div>
+        <aside class="notes">
+          <div style="font-family:monospace;font-size:.74rem;font-weight:800;color:var(--org);margin-bottom:4px">ITERATION 03 // SHOOTER</div>
+          <h3>Shooter Iteration</h3>
+          <p><strong>What We Had:</strong> Our original robot used an existing baseline shooter design that had noticeable flex during high-speed launches.</p>
+          <p><strong>What We Changed:</strong> We designed and 3D-printed a new rigid shooter structure (Fig. A) across three CAD layout revisions (Figs. B–D), stiffening the frame to reduce unwanted movement and improve shot accuracy.</p>
+          <p><strong>Problem:</strong> The new shooter assembly came out slightly too large to fit cleanly within our robot's mounting envelope.</p>
+          <table>
+            <tr><td>Iteration</td><td>IT-03</td></tr>
+            <tr><td>Subsystem</td><td>Shooter</td></tr>
+            <tr><td>Part</td><td>Rigid shooter assembly</td></tr>
+            <tr><td>Process</td><td>FDM / PLA</td></tr>
+            <tr><td>Status</td><td>In fitment</td></tr>
+          </table>
+          <div class="next"><strong style="color:var(--blu);font-family:monospace;font-size:.75rem">NEXT STEPS</strong><br>Resize the shooter to make it smaller while keeping the improved stability and accuracy of the new design.</div>
+        </aside>
+      </div>
+      <div class="it-lay" style="margin-bottom:44px;padding-bottom:44px;border-bottom:1.5px dashed var(--bdr)">
+        <div class="grid2">
+          <div class="taped"><img src="shooter-v3-printed.jpg" onerror="this.src='https://placehold.co'"><div class="cap">FIG. A — COMPACT SHOOTER REDESIGN</div></div>
+          <div class="taped"><img src="shooter-v3-cad1.jpg" onerror="this.src='https://placehold.co'"><div class="cap">FIG. B — DOWNSIZED GEOMETRY CAD</div></div>
+          <div class="taped"><img src="shooter-v3-cad2.jpg" onerror="this.src='https://placehold.co'"><div class="cap">FIG. C — CHASSIS FITMENT &amp; MOUNTING</div></div>
+          <div class="taped"><img src="shooter-v3-test.jpg" onerror="this.src='https://placehold.co'"><div class="cap">FIG. D — ROBOT INTEGRATION &amp; TEST</div></div>
+        </div>
+        <aside class="notes">
+          <div style="font-family:monospace;font-size:.74rem;font-weight:800;color:var(--org);margin-bottom:4px">ITERATION 04 // SHOOTER</div>
+          <h3>Compact Shooter Redesign</h3>
+          <p><strong>What We Had:</strong> Our IT-03 rigid shooter improved launch stability and accuracy, but its oversized footprint prevented it from mounting cleanly inside the robot's frame.</p>
+          <p><strong>What We Changed:</strong> We overhauled the shooter geometry in CAD (Figs. B–C) and printed a compact revision (Fig. A), trimming excess bulk and reshaping the housing while keeping the reinforced structure that eliminated flex.</p>
+          <p><strong>Result:</strong> The redesigned shooter now clears surrounding subsystems and seats properly on the chassis without sacrificing shot consistency (Fig. D).</p>
+          <table>
+            <tr><td>Iteration</td><td>IT-04</td></tr>
+            <tr><td>Subsystem</td><td>Shooter</td></tr>
+            <tr><td>Part</td><td>Compact rigid shooter</td></tr>
+            <tr><td>Process</td><td>FDM / PLA</td></tr>
+            <tr><td>Status</td><td>Mounted &amp; testing</td></tr>
+          </table>
+          <div class="next"><strong style="color:var(--blu);font-family:monospace;font-size:.75rem">NEXT STEPS</strong><br>Run full-field shooting consistency trials and fine-tune flywheel/launch angles for match play.</div>
+        </aside>
+      </div>
+      <div class="it-lay" style="margin-bottom:44px;padding-bottom:44px;border-bottom:1.5px dashed var(--bdr)">
+        <div class="grid2">
+          <div class="taped"><img src="shooter-printed.jpg" onerror="this.src='https://placehold.co'"><div class="cap">FIG. A — 3D-PRINTED SHOOTER PROTOTYPE</div></div>
+          <div class="taped"><img src="shooter-cad1.jpg" onerror="this.src='https://placehold.co'"><div class="cap">FIG. B — SHOOTER CAD DESIGN V1</div></div>
+          <div class="taped"><img src="shooter-cad2.jpg" onerror="this.src='https://placehold.co'"><div class="cap">FIG. C — RIGIDITY &amp; MOUNTING GEOMETRY</div></div>
+          <div class="taped"><img src="shooter-cad3.jpg" onerror="this.src='https://placehold.co'"><div class="cap">FIG. D — ENVELOPE &amp; CLEARANCE REVIEW</div></div>
+        </div>
+        <aside class="notes">
+          <div style="font-family:monospace;font-size:.74rem;font-weight:800;color:var(--org);margin-bottom:4px">ITERATION 03 // SHOOTER</div>
+          <h3>Shooter Iteration</h3>
+          <p><strong>What We Had:</strong> Our original robot used an existing baseline shooter design that had noticeable flex during high-speed launches.</p>
+          <p><strong>What We Changed:</strong> We designed and 3D-printed a new rigid shooter structure (Fig. A) across three CAD layout revisions (Figs. B–D), stiffening the frame to reduce unwanted movement and improve shot accuracy.</p>
+          <p><strong>Problem:</strong> The new shooter assembly came out slightly too large to fit cleanly within our robot's mounting envelope.</p>
+          <table>
+            <tr><td>Iteration</td><td>IT-03</td></tr>
+            <tr><td>Subsystem</td><td>Shooter</td></tr>
+            <tr><td>Part</td><td>Rigid shooter assembly</td></tr>
+            <tr><td>Process</td><td>FDM / PLA</td></tr>
+            <tr><td>Status</td><td>In fitment</td></tr>
+          </table>
+          <div class="next"><strong style="color:var(--blu);font-family:monospace;font-size:.75rem">NEXT STEPS</strong><br>Resize the shooter to make it smaller while keeping the improved stability and accuracy of the new design.</div>
+        </aside>
+      </div>
+      <div class="it-lay" style="margin-bottom:44px;padding-bottom:44px;border-bottom:1.5px dashed var(--bdr)">
+        <div class="grid2">
+          <div class="taped"><img src="shooter-v3-printed.jpg" onerror="this.src='https://placehold.co'"><div class="cap">FIG. A — COMPACT SHOOTER REDESIGN</div></div>
+          <div class="taped"><img src="shooter-v3-cad1.jpg" onerror="this.src='https://placehold.co'"><div class="cap">FIG. B — DOWNSIZED GEOMETRY CAD</div></div>
+          <div class="taped"><img src="shooter-v3-cad2.jpg" onerror="this.src='https://placehold.co'"><div class="cap">FIG. C — CHASSIS FITMENT &amp; MOUNTING</div></div>
+          <div class="taped"><img src="shooter-v3-test.jpg" onerror="this.src='https://placehold.co'"><div class="cap">FIG. D — ROBOT INTEGRATION &amp; TEST</div></div>
+        </div>
+        <aside class="notes">
+          <div style="font-family:monospace;font-size:.74rem;font-weight:800;color:var(--org);margin-bottom:4px">ITERATION 04 // SHOOTER</div>
+          <h3>Compact Shooter Redesign</h3>
+          <p><strong>What We Had:</strong> Our IT-03 rigid shooter improved launch stability and accuracy, but its oversized footprint prevented it from mounting cleanly inside the robot's frame.</p>
+          <p><strong>What We Changed:</strong> We overhauled the shooter geometry in CAD (Figs. B–C) and printed a compact revision (Fig. A), trimming excess bulk and reshaping the housing while keeping the reinforced structure that eliminated flex.</p>
+          <p><strong>Result:</strong> The redesigned shooter now clears surrounding subsystems and seats properly on the chassis without sacrificing shot consistency (Fig. D).</p>
+          <table>
+            <tr><td>Iteration</td><td>IT-04</td></tr>
+            <tr><td>Subsystem</td><td>Shooter</td></tr>
+            <tr><td>Part</td><td>Compact rigid shooter</td></tr>
+            <tr><td>Process</td><td>FDM / PLA</td></tr>
+            <tr><td>Status</td><td>Mounted &amp; testing</td></tr>
+          </table>
+          <div class="next"><strong style="color:var(--blu);font-family:monospace;font-size:.75rem">NEXT STEPS</strong><br>Run full-field shooting consistency trials and fine-tune flywheel/launch angles for match play.</div>
+        </aside>
+      </div>
+   <div class="it-lay" style="margin-bottom:44px;padding-bottom:44px;border-bottom:1.5px dashed var(--bdr)">
+        <div class="grid2">
+          <div class="taped"><img src="shooter-printed.jpg" onerror="this.src='https://placehold.co'"><div class="cap">FIG. A — 3D-PRINTED SHOOTER PROTOTYPE</div></div>
+          <div class="taped"><img src="shooter-cad1.jpg" onerror="this.src='https://placehold.co'"><div class="cap">FIG. B — SHOOTER CAD DESIGN V1</div></div>
+          <div class="taped"><img src="shooter-cad2.jpg" onerror="this.src='https://placehold.co'"><div class="cap">FIG. C — RIGIDITY &amp; MOUNTING GEOMETRY</div></div>
+          <div class="taped"><img src="shooter-cad3.jpg" onerror="this.src='https://placehold.co'"><div class="cap">FIG. D — ENVELOPE &amp; CLEARANCE REVIEW</div></div>
+        </div>
+        <aside class="notes">
+          <div style="font-family:monospace;font-size:.74rem;font-weight:800;color:var(--org);margin-bottom:4px">ITERATION 03 // SHOOTER</div>
+          <h3>Shooter Iteration</h3>
+          <p><strong>What We Had:</strong> Our original robot used an existing baseline shooter design that had noticeable flex during high-speed launches.</p>
+          <p><strong>What We Changed:</strong> We designed and 3D-printed a new rigid shooter structure (Fig. A) across three CAD layout revisions (Figs. B–D), stiffening the frame to reduce unwanted movement and improve shot accuracy.</p>
+          <p><strong>Problem:</strong> The new shooter assembly came out slightly too large to fit cleanly within our robot's mounting envelope.</p>
+          <table>
+            <tr><td>Iteration</td><td>IT-03</td></tr>
+            <tr><td>Subsystem</td><td>Shooter</td></tr>
+            <tr><td>Part</td><td>Rigid shooter assembly</td></tr>
+            <tr><td>Process</td><td>FDM / PLA</td></tr>
+            <tr><td>Status</td><td>In fitment</td></tr>
+          </table>
+          <div class="next"><strong style="color:var(--blu);font-family:monospace;font-size:.75rem">NEXT STEPS</strong><br>Resize the shooter to make it smaller while keeping the improved stability and accuracy of the new design.</div>
+        </aside>
+      </div>
+      <div class="it-lay" style="margin-bottom:44px;padding-bottom:44px;border-bottom:1.5px dashed var(--bdr)">
+        <div class="grid2">
+          <div class="taped"><img src="shooter-v3-printed.jpg" onerror="this.src='https://placehold.co'"><div class="cap">FIG. A — COMPACT SHOOTER REDESIGN</div></div>
+          <div class="taped"><img src="shooter-v3-cad1.jpg" onerror="this.src='https://placehold.co'"><div class="cap">FIG. B — DOWNSIZED GEOMETRY CAD</div></div>
+          <div class="taped"><img src="shooter-v3-cad2.jpg" onerror="this.src='https://placehold.co'"><div class="cap">FIG. C — CHASSIS FITMENT &amp; MOUNTING</div></div>
+          <div class="taped"><img src="shooter-v3-test.jpg" onerror="this.src='https://placehold.co'"><div class="cap">FIG. D — ROBOT INTEGRATION &amp; TEST</div></div>
+        </div>
+        <aside class="notes">
+          <div style="font-family:monospace;font-size:.74rem;font-weight:800;color:var(--org);margin-bottom:4px">ITERATION 04 // SHOOTER</div>
+          <h3>Compact Shooter Redesign</h3>
+          <p><strong>What We Had:</strong> Our IT-03 rigid shooter improved launch stability and accuracy, but its oversized footprint prevented it from mounting cleanly inside the robot's frame.</p>
+          <p><strong>What We Changed:</strong> We overhauled the shooter geometry in CAD (Figs. B–C) and printed a compact revision (Fig. A), trimming excess bulk and reshaping the housing while keeping the reinforced structure that eliminated flex.</p>
+          <p><strong>Result:</strong> The redesigned shooter now clears surrounding subsystems and seats properly on the chassis without sacrificing shot consistency (Fig. D).</p>
+          <table>
+            <tr><td>Iteration</td><td>IT-04</td></tr>
+            <tr><td>Subsystem</td><td>Shooter</td></tr>
+            <tr><td>Part</td><td>Compact rigid shooter</td></tr>
+            <tr><td>Process</td><td>FDM / PLA</td></tr>
+            <tr><td>Status</td><td>Mounted &amp; testing</td></tr>
+          </table>
+          <div class="next"><strong style="color:var(--blu);font-family:monospace;font-size:.75rem">NEXT STEPS</strong><br>Run full-field shooting consistency trials and fine-tune flywheel/launch angles for match play.</div>
+        </aside>
+      </div>
+            <div class="it-lay" style="margin-bottom:44px;padding-bottom:44px;border-bottom:1.5px dashed var(--bdr)">
         <div class="grid2">
           <div class="taped"><img src="mecanum-chassis1.jpg" onerror="this.src='https://placehold.co'"><div class="cap">FIG. A — MECANUM DRIVETRAIN ASSEMBLY</div></div>
           <div class="taped"><img src="mecanum-chassis2.jpg" onerror="this.src='https://placehold.co'"><div class="cap">FIG. B — CHASSIS LAYOUT &amp; WHEEL GEOMETRY</div></div>
         </div>
         <aside class="notes">
-          <div style="font-family:monospace;font-size:.74rem;font-weight:800;color:var(--org);margin-bottom:4px">ITERATION 04 // DRIVETRAIN</div>
+          <div style="font-family:monospace;font-size:.74rem;font-weight:800;color:var(--org);margin-bottom:4px">ITERATION 05 // DRIVETRAIN</div>
           <h3>Mecanum Chassis Upgrade</h3>
           <p><strong>What We Had:</strong> Our original robot ran a 6-wheel-drive chassis, which gave solid straight-line traction but required multi-point turns to line up with field targets.</p>
           <p><strong>What We Changed:</strong> We transitioned to an omnidirectional mecanum wheel chassis (Figs. A–B), allowing the robot to strafe sideways, rotate in place, and align smoothly during both tele-op and autonomous runs.</p>
           <p><strong>Result:</strong> Faster cycle alignments and tighter maneuverability around field obstacles without sacrificing drivetrain rigidity.</p>
           <table>
-            <tr><td>Iteration</td><td>IT-04</td></tr>
+            <tr><td>Iteration</td><td>IT-05</td></tr>
             <tr><td>Subsystem</td><td>Drivetrain</td></tr>
             <tr><td>Part</td><td>Mecanum wheel chassis</td></tr>
             <tr><td>Drive Type</td><td>4-Wheel Omnidirectional</td></tr>
             <tr><td>Status</td><td>Built &amp; operational</td></tr>
           </table>
           <div class="next"><strong style="color:var(--blu);font-family:monospace;font-size:.75rem">NEXT STEPS</strong><br>Calibrate field-centric drive constants and tune autonomous strafing trajectories.</div>
+        </aside>
+      </div>
+      <div class="it-lay" style="margin-bottom:44px;padding-bottom:44px;border-bottom:1.5px dashed var(--bdr)">
+        <div class="grid2">
+          <div class="taped"><img src="rubber-intake1.jpg" onerror="this.src='https://placehold.co'"><div class="cap">FIG. A — RUBBER BAND INTAKE ASSEMBLY</div></div>
+          <div class="taped"><img src="rubber-intake2.jpg" onerror="this.src='https://placehold.co'"><div class="cap">FIG. B — TRANSFER PATH TOWARD SHOOTER</div></div>
+        </div>
+        <aside class="notes">
+          <div style="font-family:monospace;font-size:.74rem;font-weight:800;color:var(--org);margin-bottom:4px">ITERATION 06 // INTAKE</div>
+          <h3>Rubber Band Intake</h3>
+          <p><strong>What We Had:</strong> Our first intake was not consistent enough at feeding game pieces reliably every cycle.</p>
+          <p><strong>What We Changed:</strong> We added a compliant rubber band intake stage (Figs. A–B) that grips balls smoothly and actively guides them along a controlled path directly toward the shooter.</p>
+          <p><strong>Result:</strong> More consistent pickups and a smoother internal transfer path from the front intake into the shooter.</p>
+          <table>
+            <tr><td>Iteration</td><td>IT-06</td></tr>
+            <tr><td>Subsystem</td><td>Intake &amp; Transfer</td></tr>
+            <tr><td>Part</td><td>Rubber band roller stage</td></tr>
+            <tr><td>Process</td><td>3D-Printed Mounts + Elastic Bands</td></tr>
+            <tr><td>Status</td><td>Built &amp; testing</td></tr>
+          </table>
+          <div class="next"><strong style="color:var(--blu);font-family:monospace;font-size:.75rem">NEXT STEPS</strong><br>Add angled guide funnels to eliminate any remaining dead zones between the intake and shooter.</div>
+        </aside>
+      </div>
+      <div class="it-lay">
+        <div class="grid2">
+          <div class="taped"><img src="funnel-cad1.jpg" onerror="this.src='https://placehold.co'"><div class="cap">FIG. A — 3D CAD FUNNEL DESIGN V1</div></div>
+          <div class="taped"><img src="funnel-cad2.jpg" onerror="this.src='https://placehold.co'"><div class="cap">FIG. B — 3D CAD FUNNEL DESIGN V2</div></div>
+        </div>
+        <aside class="notes">
+          <div style="font-family:monospace;font-size:.74rem;font-weight:800;color:var(--org);margin-bottom:4px">ITERATION 07 // BALL GUIDANCE</div>
+          <h3>Ball Guide Funnels</h3>
+          <p><strong>What We Had:</strong> Even with the rubber band intake moving balls toward the shooter, game pieces could still drift slightly off-center during fast movement.</p>
+          <p><strong>What We Changed:</strong> We modeled two custom 3D funnel geometries in CAD (Figs. A–B) to channel incoming balls smoothly from the intake path directly into the center of the shooter.</p>
+          <p><strong>Result:</strong> Predictable ball alignment entering the shooter with zero corner jamming.</p>
+          <table>
+            <tr><td>Iteration</td><td>IT-07</td></tr>
+            <tr><td>Subsystem</td><td>Transfer &amp; Guidance</td></tr>
+            <tr><td>Part</td><td>3D-Printed Guide Funnels</td></tr>
+            <tr><td>Process</td><td>Onshape CAD // FDM</td></tr>
+            <tr><td>Status</td><td>CAD complete &amp; printing</td></tr>
+          </table>
+          <div class="next"><strong style="color:var(--blu);font-family:monospace;font-size:.75rem">NEXT STEPS</strong><br>3D print both funnel designs, test ball feed speed under full drive motion, and lock in the final geometry.</div>
         </aside>
       </div>
     </section>
