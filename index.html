@@ -25,10 +25,10 @@ section:first-of-type{padding-top:6px}section:last-of-type{border-bottom:none}
 .srow{display:flex;justify-content:space-between;align-items:flex-end;flex-wrap:wrap;gap:10px;margin-bottom:20px}
 .slbl{font-family:monospace;color:var(--blu);font-size:.78rem;font-weight:900;letter-spacing:1px}
 .stag{font-family:monospace;font-size:.74rem;font-weight:700;color:var(--mut)}
-h1{font-size:clamp(2.6rem,6vw,4.5rem);line-height:.95;letter-spacing:-2px;margin:10px 0 16px}
+h1{font-size:clamp(2.5rem,5.5vw,4.2rem);line-height:.95;letter-spacing:-2px;margin:10px 0 16px}
 h1 span{display:block;color:var(--org);text-decoration:underline wavy 3px;text-underline-offset:7px}
 h2{margin:0;font-size:clamp(1.7rem,4vw,2.5rem);letter-spacing:-1px;text-transform:uppercase}
-.hero{display:grid;grid-template-columns:0.8fr 1.2fr;align-items:center;gap:36px}
+.hero{display:grid;grid-template-columns:0.8fr 1.25fr;align-items:center;gap:32px}
 .eye{display:inline-block;font-family:monospace;font-size:.76rem;font-weight:800;color:var(--blu);background:rgba(29,111,165,.1);padding:4px 9px;border-radius:4px}
 .btns{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}
 .btn{padding:10px 16px;border-radius:6px;text-decoration:none;font-family:monospace;font-weight:800;font-size:.82rem}
@@ -42,16 +42,17 @@ body.bp .taped{background:#132038;border-color:var(--bdr)}
 .grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
 .grid2{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}
 .card{padding:18px;background:var(--alt);border:1.5px solid var(--bdr);border-radius:6px}
-.stream{position:relative;max-width:440px;border:2px solid var(--ink);border-radius:8px;overflow:hidden;background:#0c111d;box-shadow:5px 5px 0 var(--ink)}
+.stream{position:relative;max-width:420px;border:2px solid var(--ink);border-radius:8px;overflow:hidden;background:#0c111d;box-shadow:5px 5px 0 var(--ink)}
 .stream video{display:block;width:100%;aspect-ratio:4/3;object-fit:cover}
-.sbadge{position:absolute;top:12px;left:12px;background:rgba(15,23,42,.85);color:#fff;border:1px solid rgba(255,255,255,.25);padding:3px 8px;font-family:monospace;font-size:.68rem;font-weight:800}
-.sover{position:absolute;left:0;right:0;bottom:0;padding:20px 14px 12px;background:linear-gradient(to top,rgba(8,12,20,.92),transparent);display:flex;justify-content:space-between;align-items:flex-end;color:#fff}
-.it-lay{display:grid;grid-template-columns:1.3fr .9fr;gap:24px;align-items:start}
-.notes{background:var(--alt);border:1.5px solid var(--ink);border-radius:6px;padding:22px;box-shadow:5px 5px 0 var(--ink)}
-.notes h3{margin:0 0 10px;text-transform:uppercase}.notes p{font-size:.9rem;color:var(--mut);margin:0 0 12px}
-table{width:100%;border-collapse:collapse;margin:14px 0;font-family:monospace;font-size:.76rem}
-td{padding:8px 4px;border-bottom:1px solid var(--bdr)}td:first-child{color:var(--mut);font-weight:700;text-transform:uppercase}td:last-child{text-align:right;font-weight:800}
-.next{margin-top:14px;padding-left:12px;border-left:3px solid var(--blu);font-size:.88rem}
+.sbadge{position:absolute;top:10px;left:10px;background:rgba(15,23,42,.85);color:#fff;border:1px solid rgba(255,255,255,.25);padding:3px 8px;font-family:monospace;font-size:.66rem;font-weight:800}
+.sover{position:absolute;left:0;right:0;bottom:0;padding:18px 12px 10px;background:linear-gradient(to top,rgba(8,12,20,.92),transparent);display:flex;justify-content:space-between;align-items:flex-end;color:#fff}
+.it-lay{display:flex;flex-direction:column;gap:16px}
+.it-lay .grid2{grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:14px}
+.notes{background:var(--alt);border:1.5px solid var(--ink);border-radius:6px;padding:18px 22px;box-shadow:5px 5px 0 var(--ink);display:grid;grid-template-columns:1.45fr 0.85fr;gap:24px;align-items:start}
+.notes h3{margin:0 0 8px;text-transform:uppercase}.notes p{font-size:.88rem;color:var(--mut);margin:0 0 10px}
+table{width:100%;border-collapse:collapse;margin:0 0 12px;font-family:monospace;font-size:.76rem}
+td{padding:6px 4px;border-bottom:1px solid var(--bdr)}td:first-child{color:var(--mut);font-weight:700;text-transform:uppercase}td:last-child{text-align:right;font-weight:800}
+.next{margin-top:8px;padding-left:12px;border-left:3px solid var(--blu);font-size:.86rem}
 .cgrid{display:grid;grid-template-columns:.9fr 1.1fr;gap:24px;align-items:start}
 .sitem{display:grid;grid-template-columns:28px 1fr;gap:10px;padding:12px 0;border-bottom:1px solid var(--bdr)}
 .ide{background:var(--code);color:#e2e8f0;border-radius:8px;border:2px solid var(--ink);box-shadow:5px 5px 0 var(--ink);overflow:hidden}
@@ -63,8 +64,8 @@ td{padding:8px 4px;border-bottom:1px solid var(--bdr)}td:first-child{color:var(-
 .cpanel{display:none;margin:0;white-space:pre}.cpanel.act{display:block}
 .ifoot{display:flex;justify-content:space-between;padding:8px 14px;background:rgba(255,255,255,.03);border-top:1px solid rgba(255,255,255,.1);font-family:monospace;font-size:.68rem;color:#64748b}
 footer{margin-top:20px;padding-top:16px;border-top:2px solid var(--ink);display:flex;justify-content:space-between;font-family:monospace;font-size:.78rem;color:var(--mut)}
-@media(max-width:880px){.hero,.it-lay,.cgrid,.grid2,.grid3{grid-template-columns:1fr}.page{padding:24px 18px 32px 36px}.page::before{left:22px}.rings{display:none}.tabs{padding-left:6px}}
-@media print{@page{size:letter;margin:.35in}body{background:#fff!important;padding:0!important;font-size:11px}.tabs,.rings,.btns{display:none!important}.page{box-shadow:none!important;border:none!important;padding:12px 16px 12px 34px!important}.page::before{left:18px!important}section{padding:18px 0!important}.it-lay,.hero,.cgrid,.taped,.card,.notes,.ide,.stream{break-inside:avoid;page-break-inside:avoid}.it-lay{margin-bottom:18px!important;padding-bottom:18px!important;gap:14px!important}.taped{padding:6px!important;box-shadow:none!important}.taped::before{display:none!important}.notes{padding:12px!important;box-shadow:none!important}}
+@media(max-width:880px){.hero,.notes,.cgrid,.grid2,.grid3{grid-template-columns:1fr}.page{padding:24px 18px 32px 36px}.page::before{left:22px}.rings{display:none}.tabs{padding-left:6px}}
+@media print{@page{size:letter;margin:.35in}body{background:#fff!important;padding:0!important;font-size:10.5px}.tabs,.rings,.btns{display:none!important}.page{box-shadow:none!important;border:none!important;padding:10px 14px 10px 30px!important}.page::before{left:16px!important}section{padding:14px 0!important}.it-lay,.hero,.cgrid,.taped,.card,.notes,.ide,.stream{break-inside:avoid;page-break-inside:avoid}.it-lay{margin-bottom:14px!important;padding-bottom:14px!important;gap:10px!important}.taped{padding:5px!important;box-shadow:none!important}.taped::before{display:none!important}.notes{padding:10px 14px!important;box-shadow:none!important;gap:14px!important}}
 </style>
 </head>
 <body>
@@ -127,28 +128,32 @@ footer{margin-top:20px;padding-top:16px;border-top:2px solid var(--ink);display:
     </section>
     <section id="iterations">
       <div class="srow"><div><div class="slbl">03 / ITERATION LOG</div><h2>Iteration Log</h2></div><div class="stag">IT-01 TO IT-07 // FULL ENGINEERING PROGRESSION</div></div>
-      <div class="it-lay" style="margin-bottom:44px;padding-bottom:44px;border-bottom:1.5px dashed var(--bdr)">
+      <div class="it-lay" style="margin-bottom:36px;padding-bottom:36px;border-bottom:1.5px dashed var(--bdr)">
         <div class="grid2">
           <div class="taped"><img src="compliant-intake1.jpg" onerror="this.src='https://placehold.co'"><div class="cap">FIG. A — COMPLIANT WHEEL INTAKE ASSEMBLY</div></div>
           <div class="taped"><img src="compliant-intake2.jpg" onerror="this.src='https://placehold.co'"><div class="cap">FIG. B — COMPLIANT WHEELS CLOSE-UP</div></div>
         </div>
         <aside class="notes">
-          <div style="font-family:monospace;font-size:.74rem;font-weight:800;color:var(--org);margin-bottom:4px">ITERATION 01 // INTAKE</div>
-          <h3>Compliant Wheel Intake</h3>
-          <p><strong>What We Had:</strong> Our initial baseline intake assembly (Fig. A) built to collect game pieces from the field floor.</p>
-          <p><strong>Design &amp; Components:</strong> This first version used soft, flexible compliant wheels (Fig. B) mounted along the intake shaft to grip and pull balls inward on contact.</p>
-          <p><strong>Observation:</strong> While the compliant wheels gripped well straight-on, pieces entering at an angle sometimes bounced or jammed before feeding cleanly into the robot.</p>
-          <table>
-            <tr><td>Iteration</td><td>IT-01</td></tr>
-            <tr><td>Subsystem</td><td>Intake</td></tr>
-            <tr><td>Part</td><td>Compliant wheel intake</td></tr>
-            <tr><td>Wheel Type</td><td>Flexible compliant wheels</td></tr>
-            <tr><td>Status</td><td>Baseline tested</td></tr>
-          </table>
-          <div class="next"><strong style="color:var(--blu);font-family:monospace;font-size:.75rem">NEXT STEP</strong><br>Transition to angled vectored wheels to center game pieces automatically at the intake mouth.</div>
+          <div>
+            <div style="font-family:monospace;font-size:.74rem;font-weight:800;color:var(--org);margin-bottom:4px">ITERATION 01 // INTAKE</div>
+            <h3>Compliant Wheel Intake</h3>
+            <p><strong>What We Had:</strong> Our initial baseline intake assembly (Fig. A) built to collect game pieces from the field floor.</p>
+            <p><strong>Design &amp; Components:</strong> This first version used soft, flexible compliant wheels (Fig. B) mounted along the intake shaft to grip and pull balls inward on contact.</p>
+            <p style="margin-bottom:0"><strong>Observation:</strong> While the compliant wheels gripped well straight-on, pieces entering at an angle sometimes bounced or jammed before feeding cleanly into the robot.</p>
+          </div>
+          <div>
+            <table>
+              <tr><td>Iteration</td><td>IT-01</td></tr>
+              <tr><td>Subsystem</td><td>Intake</td></tr>
+              <tr><td>Part</td><td>Compliant wheel intake</td></tr>
+              <tr><td>Wheel Type</td><td>Flexible compliant wheels</td></tr>
+              <tr><td>Status</td><td>Baseline tested</td></tr>
+            </table>
+            <div class="next"><strong style="color:var(--blu);font-family:monospace;font-size:.75rem">NEXT STEP</strong><br>Transition to angled vectored wheels to center game pieces automatically at the intake mouth.</div>
+          </div>
         </aside>
       </div>
-      <div class="it-lay" style="margin-bottom:44px;padding-bottom:44px;border-bottom:1.5px dashed var(--bdr)">
+      <div class="it-lay" style="margin-bottom:36px;padding-bottom:36px;border-bottom:1.5px dashed var(--bdr)">
         <div class="grid2">
           <div class="taped"><img src="fig-a-wheels.jpg" onerror="this.src='https://placehold.co'"><div class="cap">FIG. A — VECTORED WHEEL PAIR</div></div>
           <div class="taped"><img src="fig-b-parts.jpg" onerror="this.src='https://placehold.co'"><div class="cap">FIG. B — WHEEL PARTS &amp; ROLLER SET</div></div>
@@ -156,22 +161,26 @@ footer{margin-top:20px;padding-top:16px;border-top:2px solid var(--ink);display:
           <div class="taped"><img src="fig-d-floor2.jpg" onerror="this.src='https://placehold.co'"><div class="cap">FIG. D — FITMENT &amp; FIELD TESTING</div></div>
         </div>
         <aside class="notes">
-          <div style="font-family:monospace;font-size:.74rem;font-weight:800;color:var(--org);margin-bottom:4px">ITERATION 02 // INTAKE</div>
-          <h3>Vectored Wheel Intake</h3>
-          <p>In this iteration we moved the intake rollers over to vectored wheels, so the angled rollers pull game pieces in more smoothly and keep them from getting stuck or misaligned at the mouth of the intake. Fig. A shows the printed pair; Fig. B shows the parts that make up each wheel — the hub and the individual rollers that press into its circumference.</p>
-          <p>The wheels came out slightly too large to seat cleanly inside the intake design, so the fitment is being adjusted before the assembly goes back onto the robot.</p>
-          <p>Figs. C and D are the CAD and build-floor verification side of the same iteration — reviewing the assembly in Onshape and checking the printed parts against the model on the build floor.</p>
-          <table>
-            <tr><td>Iteration</td><td>IT-02</td></tr>
-            <tr><td>Subsystem</td><td>Intake</td></tr>
-            <tr><td>Part</td><td>Vectored guide wheels</td></tr>
-            <tr><td>Process</td><td>FDM / PLA</td></tr>
-            <tr><td>Status</td><td>In fitment</td></tr>
-          </table>
-          <div class="next"><strong style="color:var(--blu);font-family:monospace;font-size:.75rem">NEXT STEP</strong><br>Resize the wheel diameter against the intake envelope, reprint, and re-test the assembly on the robot.</div>
+          <div>
+            <div style="font-family:monospace;font-size:.74rem;font-weight:800;color:var(--org);margin-bottom:4px">ITERATION 02 // INTAKE</div>
+            <h3>Vectored Wheel Intake</h3>
+            <p>In this iteration we moved the intake rollers over to vectored wheels, so the angled rollers pull game pieces in more smoothly and keep them from getting stuck or misaligned at the mouth of the intake. Fig. A shows the printed pair; Fig. B shows the parts that make up each wheel — the hub and the individual rollers that press into its circumference.</p>
+            <p>The wheels came out slightly too large to seat cleanly inside the intake design, so the fitment is being adjusted before the assembly goes back onto the robot.</p>
+            <p style="margin-bottom:0">Figs. C and D are the CAD and build-floor verification side of the same iteration — reviewing the assembly in Onshape and checking the printed parts against the model on the build floor.</p>
+          </div>
+          <div>
+            <table>
+              <tr><td>Iteration</td><td>IT-02</td></tr>
+              <tr><td>Subsystem</td><td>Intake</td></tr>
+              <tr><td>Part</td><td>Vectored guide wheels</td></tr>
+              <tr><td>Process</td><td>FDM / PLA</td></tr>
+              <tr><td>Status</td><td>In fitment</td></tr>
+            </table>
+            <div class="next"><strong style="color:var(--blu);font-family:monospace;font-size:.75rem">NEXT STEP</strong><br>Resize the wheel diameter against the intake envelope, reprint, and re-test the assembly on the robot.</div>
+          </div>
         </aside>
       </div>
-      <div class="it-lay" style="margin-bottom:44px;padding-bottom:44px;border-bottom:1.5px dashed var(--bdr)">
+      <div class="it-lay" style="margin-bottom:36px;padding-bottom:36px;border-bottom:1.5px dashed var(--bdr)">
         <div class="grid2">
           <div class="taped"><img src="shooter-printed.jpg" onerror="this.src='https://placehold.co'"><div class="cap">FIG. A — 3D-PRINTED SHOOTER PROTOTYPE</div></div>
           <div class="taped"><img src="shooter-cad1.jpg" onerror="this.src='https://placehold.co'"><div class="cap">FIG. B — SHOOTER CAD DESIGN V1</div></div>
@@ -179,22 +188,26 @@ footer{margin-top:20px;padding-top:16px;border-top:2px solid var(--ink);display:
           <div class="taped"><img src="shooter-cad3.jpg" onerror="this.src='https://placehold.co'"><div class="cap">FIG. D — ENVELOPE &amp; CLEARANCE REVIEW</div></div>
         </div>
         <aside class="notes">
-          <div style="font-family:monospace;font-size:.74rem;font-weight:800;color:var(--org);margin-bottom:4px">ITERATION 03 // SHOOTER</div>
-          <h3>Shooter Iteration</h3>
-          <p><strong>What We Had:</strong> Our original robot used an existing baseline shooter design that had noticeable flex during high-speed launches.</p>
-          <p><strong>What We Changed:</strong> We designed and 3D-printed a new rigid shooter structure (Fig. A) across three CAD layout revisions (Figs. B–D), stiffening the frame to reduce unwanted movement and improve shot accuracy.</p>
-          <p><strong>Problem:</strong> The new shooter assembly came out slightly too large to fit cleanly within our robot's mounting envelope.</p>
-          <table>
-            <tr><td>Iteration</td><td>IT-03</td></tr>
-            <tr><td>Subsystem</td><td>Shooter</td></tr>
-            <tr><td>Part</td><td>Rigid shooter assembly</td></tr>
-            <tr><td>Process</td><td>FDM / PLA</td></tr>
-            <tr><td>Status</td><td>In fitment</td></tr>
-          </table>
-          <div class="next"><strong style="color:var(--blu);font-family:monospace;font-size:.75rem">NEXT STEPS</strong><br>Resize the shooter to make it smaller while keeping the improved stability and accuracy of the new design.</div>
+          <div>
+            <div style="font-family:monospace;font-size:.74rem;font-weight:800;color:var(--org);margin-bottom:4px">ITERATION 03 // SHOOTER</div>
+            <h3>Shooter Iteration</h3>
+            <p><strong>What We Had:</strong> Our original robot used an existing baseline shooter design that had noticeable flex during high-speed launches.</p>
+            <p><strong>What We Changed:</strong> We designed and 3D-printed a new rigid shooter structure (Fig. A) across three CAD layout revisions (Figs. B–D), stiffening the frame to reduce unwanted movement and improve shot accuracy.</p>
+            <p style="margin-bottom:0"><strong>Problem:</strong> The new shooter assembly came out slightly too large to fit cleanly within our robot's mounting envelope.</p>
+          </div>
+          <div>
+            <table>
+              <tr><td>Iteration</td><td>IT-03</td></tr>
+              <tr><td>Subsystem</td><td>Shooter</td></tr>
+              <tr><td>Part</td><td>Rigid shooter assembly</td></tr>
+              <tr><td>Process</td><td>FDM / PLA</td></tr>
+              <tr><td>Status</td><td>In fitment</td></tr>
+            </table>
+            <div class="next"><strong style="color:var(--blu);font-family:monospace;font-size:.75rem">NEXT STEPS</strong><br>Resize the shooter to make it smaller while keeping the improved stability and accuracy of the new design.</div>
+          </div>
         </aside>
       </div>
-      <div class="it-lay" style="margin-bottom:44px;padding-bottom:44px;border-bottom:1.5px dashed var(--bdr)">
+      <div class="it-lay" style="margin-bottom:36px;padding-bottom:36px;border-bottom:1.5px dashed var(--bdr)">
         <div class="grid2">
           <div class="taped"><img src="shooter-v3-printed.jpg" onerror="this.src='https://placehold.co'"><div class="cap">FIG. A — COMPACT SHOOTER REDESIGN</div></div>
           <div class="taped"><img src="shooter-v3-cad1.jpg" onerror="this.src='https://placehold.co'"><div class="cap">FIG. B — DOWNSIZED GEOMETRY CAD</div></div>
@@ -202,81 +215,98 @@ footer{margin-top:20px;padding-top:16px;border-top:2px solid var(--ink);display:
           <div class="taped"><img src="shooter-v3-test.jpg" onerror="this.src='https://placehold.co'"><div class="cap">FIG. D — ROBOT INTEGRATION &amp; TEST</div></div>
         </div>
         <aside class="notes">
-          <div style="font-family:monospace;font-size:.74rem;font-weight:800;color:var(--org);margin-bottom:4px">ITERATION 04 // SHOOTER</div>
-          <h3>Compact Shooter Redesign</h3>
-          <p><strong>What We Had:</strong> Our IT-03 rigid shooter improved launch stability and accuracy, but its oversized footprint prevented it from mounting cleanly inside the robot's frame.</p>
-          <p><strong>What We Changed:</strong> We overhauled the shooter geometry in CAD (Figs. B–C) and printed a compact revision (Fig. A), trimming excess bulk and reshaping the housing while keeping the reinforced structure that eliminated flex.</p>
-          <p><strong>Result:</strong> The redesigned shooter now clears surrounding subsystems and seats properly on the chassis without sacrificing shot consistency (Fig. D).</p>
-          <table>
-            <tr><td>Iteration</td><td>IT-04</td></tr>
-            <tr><td>Subsystem</td><td>Shooter</td></tr>
-            <tr><td>Part</td><td>Compact rigid shooter</td></tr>
-            <tr><td>Process</td><td>FDM / PLA</td></tr>
-            <tr><td>Status</td><td>Mounted &amp; testing</td></tr>
-          </table>
-          <div class="next"><strong style="color:var(--blu);font-family:monospace;font-size:.75rem">NEXT STEPS</strong><br>Run full-field shooting consistency trials and fine-tune flywheel/launch angles for match play.</div>
+          <div>
+            <div style="font-family:monospace;font-size:.74rem;font-weight:800;color:var(--org);margin-bottom:4px">ITERATION 04 // SHOOTER</div>
+            <h3>Compact Shooter Redesign</h3>
+            <p><strong>What We Had:</strong> Our IT-03 rigid shooter improved launch stability and accuracy, but its oversized footprint prevented it from mounting cleanly inside the robot's frame.</p>
+            <p><strong>What We Changed:</strong> We overhauled the shooter geometry in CAD (Figs. B–C) and printed a compact revision (Fig. A), trimming excess bulk and reshaping the housing while keeping the reinforced structure that eliminated flex.</p>
+            <p style="margin-bottom:0"><strong>Result:</strong> The redesigned shooter now clears surrounding subsystems and seats properly on the chassis without sacrificing shot consistency (Fig. D).</p>
+          </div>
+          <div>
+            <table>
+              <tr><td>Iteration</td><td>IT-04</td></tr>
+              <tr><td>Subsystem</td><td>Shooter</td></tr>
+              <tr><td>Part</td><td>Compact rigid shooter</td></tr>
+              <tr><td>Process</td><td>FDM / PLA</td></tr>
+              <tr><td>Status</td><td>Mounted &amp; testing</td></tr>
+            </table>
+            <div class="next"><strong style="color:var(--blu);font-family:monospace;font-size:.75rem">NEXT STEPS</strong><br>Run full-field shooting consistency trials and fine-tune flywheel/launch angles for match play.</div>
+          </div>
         </aside>
       </div>
-      <div class="it-lay" style="margin-bottom:44px;padding-bottom:44px;border-bottom:1.5px dashed var(--bdr)">
+      <div class="it-lay" style="margin-bottom:36px;padding-bottom:36px;border-bottom:1.5px dashed var(--bdr)">
         <div class="grid2">
           <div class="taped"><img src="mecanum-chassis1.jpg" onerror="this.src='https://placehold.co'"><div class="cap">FIG. A — MECANUM DRIVETRAIN ASSEMBLY</div></div>
           <div class="taped"><img src="mecanum-chassis2.jpg" onerror="this.src='https://placehold.co'"><div class="cap">FIG. B — CHASSIS LAYOUT &amp; WHEEL GEOMETRY</div></div>
         </div>
         <aside class="notes">
-          <div style="font-family:monospace;font-size:.74rem;font-weight:800;color:var(--org);margin-bottom:4px">ITERATION 05 // DRIVETRAIN</div>
-          <h3>Mecanum Chassis Upgrade</h3>
-          <p><strong>What We Had:</strong> Our original robot ran a 6-wheel-drive chassis, which gave solid straight-line traction but required multi-point turns to line up with field targets.</p>
-          <p><strong>What We Changed:</strong> We transitioned to an omnidirectional mecanum wheel chassis (Figs. A–B), allowing the robot to strafe sideways, rotate in place, and align smoothly during both tele-op and autonomous runs.</p>
-          <p><strong>Result:</strong> Faster cycle alignments and tighter maneuverability around field obstacles without sacrificing drivetrain rigidity.</p>
-          <table>
-            <tr><td>Iteration</td><td>IT-05</td></tr>
-            <tr><td>Subsystem</td><td>Drivetrain</td></tr>
-            <tr><td>Part</td><td>Mecanum wheel chassis</td></tr>
-            <tr><td>Drive Type</td><td>4-Wheel Omnidirectional</td></tr>
-            <tr><td>Status</td><td>Built &amp; operational</td></tr>
-          </table>
-          <div class="next"><strong style="color:var(--blu);font-family:monospace;font-size:.75rem">NEXT STEPS</strong><br>Calibrate field-centric drive constants and tune autonomous strafing trajectories.</div>
+          <div>
+            <div style="font-family:monospace;font-size:.74rem;font-weight:800;color:var(--org);margin-bottom:4px">ITERATION 05 // DRIVETRAIN</div>
+            <h3>Mecanum Chassis Upgrade</h3>
+            <p><strong>What We Had:</strong> Our original robot ran a 6-wheel-drive chassis, which gave solid straight-line traction but required multi-point turns to line up with field targets.</p>
+            <p><strong>What We Changed:</strong> We transitioned to an omnidirectional mecanum wheel chassis (Figs. A–B), allowing the robot to strafe sideways, rotate in place, and align smoothly during both tele-op and autonomous runs.</p>
+            <p style="margin-bottom:0"><strong>Result:</strong> Faster cycle alignments and tighter maneuverability around field obstacles without sacrificing drivetrain rigidity.</p>
+          </div>
+          <div>
+            <table>
+              <tr><td>Iteration</td><td>IT-05</td></tr>
+              <tr><td>Subsystem</td><td>Drivetrain</td></tr>
+              <tr><td>Part</td><td>Mecanum wheel chassis</td></tr>
+              <tr><td>Drive Type</td><td>4-Wheel Omnidirectional</td></tr>
+              <tr><td>Status</td><td>Built &amp; operational</td></tr>
+            </table>
+            <div class="next"><strong style="color:var(--blu);font-family:monospace;font-size:.75rem">NEXT STEPS</strong><br>Calibrate field-centric drive constants and tune autonomous strafing trajectories.</div>
+          </div>
         </aside>
       </div>
-      <div class="it-lay" style="margin-bottom:44px;padding-bottom:44px;border-bottom:1.5px dashed var(--bdr)">
+      <div class="it-lay" style="margin-bottom:36px;padding-bottom:36px;border-bottom:1.5px dashed var(--bdr)">
         <div class="grid2">
           <div class="taped"><img src="rubber-intake1.jpg" onerror="this.src='https://placehold.co'"><div class="cap">FIG. A — RUBBER BAND INTAKE ASSEMBLY</div></div>
           <div class="taped"><img src="rubber-intake2.jpg" onerror="this.src='https://placehold.co'"><div class="cap">FIG. B — TRANSFER PATH TOWARD SHOOTER</div></div>
         </div>
         <aside class="notes">
-          <div style="font-family:monospace;font-size:.74rem;font-weight:800;color:var(--org);margin-bottom:4px">ITERATION 06 // INTAKE</div>
-          <h3>Rubber Band Intake</h3>
-          <p><strong>What We Had:</strong> Our first intake was not consistent enough at feeding game pieces reliably every cycle.</p>
-          <p><strong>What We Changed:</strong> We added a compliant rubber band intake stage (Figs. A–B) that grips balls smoothly and actively guides them along a controlled path directly toward the shooter.</p>
-          <p><strong>Result:</strong> More consistent pickups and a smoother internal transfer path from the front intake into the shooter.</p>
-          <table>
-            <tr><td>Iteration</td><td>IT-06</td></tr>
-            <tr><td>Subsystem</td><td>Intake &amp; Transfer</td></tr>
-            <tr><td>Part</td><td>Rubber band roller stage</td></tr>
-            <tr><td>Process</td><td>3D-Printed Mounts + Elastic Bands</td></tr>
-            <tr><td>Status</td><td>Built &amp; testing</td></tr>
-          </table>
-          <div class="next"><strong style="color:var(--blu);font-family:monospace;font-size:.75rem">NEXT STEPS</strong><br>Add angled guide funnels to eliminate any remaining dead zones between the intake and shooter.</div>
+          <div>
+            <div style="font-family:monospace;font-size:.74rem;font-weight:800;color:var(--org);margin-bottom:4px">ITERATION 06 // INTAKE</div>
+            <h3>Rubber Band Intake</h3>
+            <p><strong>What We Had:</strong> Our first intake was not consistent enough at feeding game pieces reliably every cycle.</p>
+            <p><strong>What We Changed:</strong> We added a compliant rubber band intake stage (Figs. A–B) that grips balls smoothly and actively guides them along a controlled path directly toward the shooter.</p>
+            <p style="margin-bottom:0"><strong>Result:</strong> More consistent pickups and a smoother internal transfer path from the front intake into the shooter.</p>
+          </div>
+          <div>
+            <table>
+              <tr><td>Iteration</td><td>IT-06</td></tr>
+              <tr><td>Subsystem</td><td>Intake &amp; Transfer</td></tr>
+              <tr><td>Part</td><td>Rubber band roller stage</td></tr>
+              <tr><td>Process</td><td>3D-Printed Mounts + Elastic Bands</td></tr>
+              <tr><td>Status</td><td>Built &amp; testing</td></tr>
+            </table>
+            <div class="next"><strong style="color:var(--blu);font-family:monospace;font-size:.75rem">NEXT STEPS</strong><br>Add angled guide funnels to eliminate any remaining dead zones between the intake and shooter.</div>
+          </div>
         </aside>
       </div>
-            <div class="it-lay">
+      <div class="it-lay">
         <div class="grid2">
           <div class="taped"><img src="funnel-cad1.jpg" onerror="this.src='https://placehold.co'"><div class="cap">FIG. A — 3D CAD FUNNEL DESIGN V1</div></div>
+          <div class="taped"><img src="funnel-cad2.jpg" onerror="this.src='https://placehold.co'"><div class="cap">FIG. B — 3D CAD FUNNEL DESIGN V2</div></div>
         </div>
         <aside class="notes">
-          <div style="font-family:monospace;font-size:.74rem;font-weight:800;color:var(--org);margin-bottom:4px">ITERATION 07 // BALL GUIDANCE</div>
-          <h3>Ball Guide Funnels</h3>
-          <p><strong>What We Had:</strong> Even with the rubber band intake moving balls toward the shooter, game pieces could still drift slightly off-center during fast movement.</p>
-          <p><strong>What We Changed:</strong> We modeled two custom 3D funnel geometries in CAD (Figs. A–B) to channel incoming balls smoothly from the intake path directly into the center of the shooter.</p>
-          <p><strong>Result:</strong> Predictable ball alignment entering the shooter with zero corner jamming.</p>
-          <table>
-            <tr><td>Iteration</td><td>IT-07</td></tr>
-            <tr><td>Subsystem</td><td>Transfer &amp; Guidance</td></tr>
-            <tr><td>Part</td><td>3D-Printed Guide Funnels</td></tr>
-            <tr><td>Process</td><td>Onshape CAD // FDM</td></tr>
-            <tr><td>Status</td><td>CAD complete &amp; printing</td></tr>
-          </table>
-          <div class="next"><strong style="color:var(--blu);font-family:monospace;font-size:.75rem">NEXT STEPS</strong><br>3D print both funnel designs, test ball feed speed under full drive motion, and lock in the final geometry.</div>
+          <div>
+            <div style="font-family:monospace;font-size:.74rem;font-weight:800;color:var(--org);margin-bottom:4px">ITERATION 07 // BALL GUIDANCE</div>
+            <h3>Ball Guide Funnels</h3>
+            <p><strong>What We Had:</strong> Even with the rubber band intake moving balls toward the shooter, game pieces could still drift slightly off-center during fast movement.</p>
+            <p><strong>What We Changed:</strong> We modeled two custom 3D funnel geometries in CAD (Figs. A–B) to channel incoming balls smoothly from the intake path directly into the center of the shooter.</p>
+            <p style="margin-bottom:0"><strong>Result:</strong> Predictable ball alignment entering the shooter with zero corner jamming.</p>
+          </div>
+          <div>
+            <table>
+              <tr><td>Iteration</td><td>IT-07</td></tr>
+              <tr><td>Subsystem</td><td>Transfer &amp; Guidance</td></tr>
+              <tr><td>Part</td><td>3D-Printed Guide Funnels</td></tr>
+              <tr><td>Process</td><td>Onshape CAD // FDM</td></tr>
+              <tr><td>Status</td><td>CAD complete &amp; printing</td></tr>
+            </table>
+            <div class="next"><strong style="color:var(--blu);font-family:monospace;font-size:.75rem">NEXT STEPS</strong><br>3D print both funnel designs, test ball feed speed under full drive motion, and lock in the final geometry.</div>
+          </div>
         </aside>
       </div>
     </section>
